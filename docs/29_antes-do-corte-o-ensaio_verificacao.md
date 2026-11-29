@@ -27,3 +27,12 @@ Lawrence (*Cancer*), Kerlikowske e colegas (*Nat Rev Clin Oncol*) e o protocolo 
 
 ## Para a autora decidir
 - A frase final, "Quem corta primeiro só consegue escrevê-las depois", afirma o que as empresas escrevem; o texto só sustenta que não encontrei registro público. Sugestão: "Quem corta primeiro, até onde encontrei, não as escreve." Não alterei.
+
+## Rodada de 29/11 (tarde): cinco PDFs novos
+- **Registro ISRCTN81384017 (cópia nova):** mesmo conteúdo da anterior; status "Recruiting", Protocol e SAP desmarcados, última edição 26/11/2025. Nada muda no texto.
+- **Sports Medicine 2026, 56:2655–2677 (Crespo-Garcia et al., exercício e câncer de mama), enviado duas vezes, arquivos idênticos:** outro assunto, não é o Kerlikowske. Não usado.
+- **Warren et al., *Nature Cancer* 7:507–521 (10/3/2026):** estudo retrospectivo de 50 mil mulheres, dois centros, leitores com arbitragem. IA no lugar do segundo leitor: sensibilidade +1,2 (IC −0,7 a 3,2) e especificidade +0,3 (0,0 a 0,6), não inferior com margem de 5 pontos; leitura humana −46%; arbitragem 3,9→9,4% (centro 1) e 11,3→13,8% (centro 2); 8,7% excluídos pela ferramenta; tempo de leitura −36% e −44% (premissa: arbitragem = 5× uma leitura); 93 de 8.732 arbitragens com acerto da IA derrubado, 86% intervalo ou rodada seguinte; "after arbitration, replacing the second reader with AI did not result in cancers being detected earlier". Ferramenta do Google; autores funcionários do Google; Gilbert consultora paga. Citam o EDITH. **Incorporado ao corpo** (seção "O que a decisão de corte raramente escreve") e à nota.
+- **Taylor-Phillips e Freeman, Comment, *Lancet Digit Health* jul/2022:** "Retrospective test-set studies are insufficient for implementation of AI because they cannot accurately predict effect on test accuracy and outcomes". Fala de estudos de conjunto de teste, não de estudos com leitores; o texto diz isso. Volume e número (4, 7) inferidos da página do artigo de Leibig na mesma edição; conferir.
+- **Lawrence (*Cancer* 132(12): e70440):** é matéria de notícias sobre Gommers, não comentário. Lida; não citada.
+- **Segue pendente:** Kerlikowske e colegas (*Nat Rev Clin Oncol* 23(5):319–320; DOI 10.1038/s41571-026-01143-0), que não veio entre os arquivos.
+- **Atenção ao tamanho:** o corpo passou a 2.045 palavras (era 1.834). A pista de Warren cabe em corte se preferir manter o texto perto de 1.800.
