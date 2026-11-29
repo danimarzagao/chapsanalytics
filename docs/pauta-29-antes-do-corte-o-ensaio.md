@@ -150,3 +150,12 @@ O pacote de informação dado ao leitor (marcas, escore de risco em decis, os 1,
 **Halliday.** A nota do RCR responde ao "anúncio de financiamento"; o relato de navegador sugere que isso aponta para 4/2/2025. Minha leitura anterior registrou 16/5/2025 na própria página, mas o domínio do RCR está bloqueado nesta rodada e não consegui reabrir. **A data não foi reconfirmada; o corpo diz "maio de 2025". Reabrir a página e conferir a data antes de publicar.**
 
 **E-mail de Lång.** O endereço não apareceu nas buscas do navegador. **Conferir no PDF da réplica antes de usá-lo.**
+
+## 11. Texto completo de Gommers e colegas lido (Lancet 2026; 407:505-514, via CAPES)
+
+- **Confirmado no texto:** margem de 20% "reflected what we considered a clinically acceptable increase in interval cancer rate in view of workload reduction"; amostra prevista de 100.000 para detectar diferença de 0,48 por mil com 80% de poder; 1,55 (1,23–1,92) contra 1,76; sensibilidade 80,5% contra 73,8%; no invasivo 78,3% contra 70,9%, no in situ 90,7% contra 91,8%; in situ detectado 68 contra 45; luminal A detectado 21% a mais sem queda nos de intervalo; 82 contra 93 ("12% fewer") e 75 contra 89 ("16% fewer"), ambos "presented descriptively".
+- **Correção em relação ao rascunho anterior:** o "12%" não é só do comunicado. O artigo o traz como diferença descritiva de contagem (82 contra 93), com ressalva de que o ensaio "was not powered to show superiority". O rascunho dizia que o artigo era "mais cuidadoso"; reescrito para dizer que o número está nos dois e que muda o estatuto.
+- **Também no texto:** "not powered to detect a reduction in interval cancers" aparece na discussão do artigo, não só na réplica. Diretriz europeia (jul/2023): recomendação condicional, evidência de baixa certeza, IA com leitura dupla e não com leitura única. Limites: um sistema, um fabricante, um centro de leitura, uma rodada, reconvocação basal baixa, radiologistas experientes, sem raça/etnia, mascaramento inviável. "Continuous performance monitoring is important."
+- **As falas de Gommers e Lång ("does not support replacing healthcare professionals"; "must be done cautiously") não constam do texto do artigo:** confirmado por busca no texto completo. A nota continua certa.
+- **Conflitos no artigo:** conferem com a nota (Lång: Siemens, AstraZeneca, N23 Health; Hofvind: acordo de pesquisa com a Screenpoint; Rosso: LEO Pharma 2/2023–1/2025, sem relação).
+- **Pendente:** Lawrence, Kerlikowske, protocolo EDITH, data da nota do RCR, e-mail de Lång.
