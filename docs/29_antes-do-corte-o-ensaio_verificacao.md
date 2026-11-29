@@ -42,3 +42,6 @@ Lawrence (*Cancer*), Kerlikowske e colegas (*Nat Rev Clin Oncol*) e o protocolo 
 - **Dois números do comentário divergem do artigo de Gommers e não foram usados:** 106.934 mulheres (o artigo: 105.934) e reconvocação de 1,4% a 1,5% (o artigo: 2,1% e 1,9%; 1,5% é falso-positivo). Registrado na nota (regra 2.13).
 - Miglioretti é co-PI do PRISM (NCT06934239), na declaração de conflitos; está na nota.
 - Incorporado ao corpo em dois parágrafos curtos e à lista de referências. Pendência encerrada: restam só o protocolo do EDITH e a conciliação "um ou dois especialistas".
+
+## Corte decidido pela autora (29/11)
+Parágrafo de Warren et al. (*Nature Cancer* 2026) removido do corpo, com o Comment de Taylor-Phillips e Freeman (2022) que o acompanhava, as duas referências e as ressalvas de conflito (Google, Gilbert) na nota. Mantido Kerlikowske et al. Corpo: 1.935 palavras. Os dois textos seguem lidos e registrados acima, caso a pista sobre o primeiro braço volte em outro ensaio da série. O texto não afirma mais nada sobre a pista retrospectiva; a frase "nenhum dos dois ensaios responde a ela ainda" continua verdadeira.
