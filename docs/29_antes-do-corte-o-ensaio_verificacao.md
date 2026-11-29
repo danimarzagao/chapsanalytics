@@ -72,3 +72,26 @@ Fonte: PDFs baixados pela autora do portal do NIHR: protocolo v3.0 (11/11/2025, 
 **Divergência sobre o número de sistemas de IA** (NIHR: 5; Warwick: 4 testados; registro: um por centro) segue registrada e fora do texto.
 
 **Outros PDFs desta rodada:** `s41746-025-02130-y` (Kerlikowske et al., *npj Digital Medicine*, modelo de risco e raça) não trata de IA em leitura de mamografia e não foi usado. Hyams, Lowry e Kerlikowske, *Expert Rev Med Devices* 23(2) (2026), é revisão que cita o MASAI; li só o resumo e as menções a MASAI; não usado. O plano de gestão e acesso a dados do NIHR não foi lido além do cabeçalho.
+
+## Relatório de revisão externo (29/11, noite): o que foi aplicado, o que não
+Cada crítica conferida contra a fonte antes de aplicar.
+
+**Aplicado (procedente):**
+- **A1** Contradição: o texto dizia que "os dois ensaios medem o dano em quem o erro atinge", mas o EDITH lista o câncer de intervalo entre os secundários e sem verba. Reescrito: MASAI como desfecho primário, EDITH como secundário.
+- **A2** Lide: "os autores dizem que o resultado não sustenta tirar gente" colidia com o corpo (o MASAI reduziu leituras; a frase de Gommers recusa substituir o profissional). Agora: "reduziu em 44% as leituras, e seus autores dizem que o resultado não sustenta trocar o radiologista pela máquina".
+- **A3** Condicional do gov.uk no mesmo parágrafo ("If the trial is successful, it could free up hundreds of radiologists..."): conferida na página; incluída. "Diz outra coisa" virou "fala em hipótese".
+- **A4 (parcial)** Parágrafo da SAP: "a proposta de cortar um leitor num sistema de saúde precisou de um registro"; a SAP "chegou, até aqui, como notícia"; a ausência de registro ficou restrita à SAP (regras 2.9 e 1.14); acrescentada "Se nada foi decidido, ainda há tempo de escrever o que o NHS escreveu."
+- **A5** "quase nunca escreve" virou "até onde encontrei, ... não escreve".
+- **A6** "Três cartas" virou "Duas das três cartas" (só duas são descritas).
+- **A7** Comitês: "um que se reúne ao menos uma vez por ano e outro a cada quatro meses" (DMC e CSMC, protocolo v4.0).
+- **B1** Frase-ponte na Coreia, interpretação da autora: "A aprovação regulatória diz que a ferramenta pode entrar no processo, e é silenciosa sobre o que se pode tirar quando ela entra." A reportagem do Korea Times não trata de remoção; a frase é inferência e precisa da aprovação dela.
+- **B3** Parágrafo das cartas dividido (cartas / réplica).
+- **C1** Amostra de 100 mil: a fonte existe (Gommers et al., métodos: margem de 20%, diferença de 0,48 por mil, poder de 80%, 100.000); a frase estava órfã. Completada.
+- **Voz:** meta-frases removidas ("o que me interessa aqui está nele", "explicam por que cito o registro", "Há um aviso a fazer antes"); referência cruzada reescrita ("o artigo 'O ônus de quem avisa' apontou como ausente"); "Lembra que" com sujeito; frase-contêiner dividida.
+
+**Não aplicado, e por quê:**
+- **C2** "27% e 27%": não é erro. A réplica diz −27% nos intervalos não luminal A e +27% na detecção, e o artigo de Gommers confere ("27% more detected cancers of the more aggressive non-luminal A subtypes").
+- **C3** "o registro cita 'Not yet recruiting'": a nota não diz isso. O registro baixado (última edição 26/11/2025) mostra "Recruiting", e a nota cita a versão pela data de edição.
+- **C4/C5** Citações de Seo Joon-beom e do protocolo: conferidas nesta sessão nos PDFs; o relatório não as reabriu.
+- **B2** Tese antecipada: não aplicada, decisão da autora.
+- **Frase final:** o relatório propõe "Nas decisões de corte que encontrei, nenhuma as publica". Mantida a que a autora adotou ("Quem corta primeiro, até onde encontrei, não as escreve.") até ela decidir.
