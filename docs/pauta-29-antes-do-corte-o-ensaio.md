@@ -88,3 +88,49 @@ Proposta C da varredura de 21 a 29/11/2026. Estado da evidência em 29/11, depoi
 3. A matéria da BBC e a fonte da fala de Stephen Harden.
 4. O dado de reconvocação e custo do MASAI final, se houver.
 5. Se o MASAI e o EDITH usam a mesma ferramenta ou ferramentas diferentes (o EDITH sorteia a ferramenta por centro).
+
+## 9. Rodada de 29/11: documentos da Lancet lidos (substitui as pendências da seção 8, itens 1 e 2)
+
+### Fontes lidas
+- **Gommers e colegas, The Lancet 2026; 407(10527):505-514 (31/1/2026):** só a **página do resumo** (sumário, referências, "Get full text access"); o texto completo não foi lido.
+- **Hernström e colegas, The Lancet Digital Health 2025 (PubMed 39904652):** texto completo, **lido**; é a análise de desempenho de triagem do mesmo ensaio. **Comment** da mesma revista, "AI for mammography: making double screen-reading history" (online em 3/2/2025), lido.
+- **Comunicado da Lancet (EurekAlert, 29/1/2026):** lido, com citações dos autores ("Quotes from Authors cannot be found in the text of the Article").
+- **Correspondence na Lancet 2026; 407(10548):2603-2605 (27/6/2026)**, sob o título "AI-supported mammography screening: measuring benefit": três cartas e a réplica dos autores (publicada online em 17/6/2026), **lidas**. Resultados abertos: Cancer (Lawrence, 2026) e Radiology/Research Highlights, só em trechos.
+- **Clinical Trial Vanguard:** o PDF chegou e não foi usado; é blog.
+
+### Números confirmados na fonte
+- **Amostra:** 105.934 mulheres sorteadas entre 12/4/2021 e 7/12/2022; 19 excluídas; **105.915 analisadas** (IA: 53.043; controle: 52.872). As duas cifras que circularam estavam certas; uma é a sorteada e outra, a analisada. Idade mediana de 53,8 e 53,7 anos.
+- **Câncer de intervalo** (entre rodadas ou até 2 anos depois da última, não detectado na triagem): 1,55 (IC 95% 1,23 a 1,92) contra 1,76 (1,42 a 2,15) por 1.000; razão 0,88 (0,65 a 1,18; p = 0,41), "a non-inferior proportion ratio". Casos: 82/53.043 e 93/52.872 (comunicado da Lancet). Invasivos: 75 contra 89; T2 ou maior: 38 contra 48; não luminal A: 43 contra 59, "descriptively".
+- **Sensibilidade** 80,5% (76,4 a 84,2) contra 73,8% (68,9 a 78,3), p = 0,031, "consistent across age and breast density, and for invasive cancer but **not for in-situ cancer**". Especificidade 98,5% nos dois.
+- **Financiamento do ensaio:** Swedish Cancer Society, Confederation of Regional Cancer Centres e verba pública sueca para pesquisa clínica.
+- **Desempenho de triagem (Lancet Digital Health, 2025):** cânceres detectados 338 contra 262; taxa de detecção de 6,4 (5,7 a 7,1) contra 5,0 (4,4 a 5,6) por 1.000, razão 1,29 (1,09 a 1,51; p = 0,0021); invasivos 270 contra 217; **in situ 68 contra 45 (razão 1,51; 1,03 a 2,19), com cerca de metade do aumento em carcinoma in situ de alto grau**; reconvocação e falso positivo sem aumento significativo (razões 1,08 e 1,01); VPP da reconvocação 1,19 (1,04 a 1,37); **leituras de tela: 61.248 contra 109.692, redução de 44,2%**. A análise intermediária de 2023 (80.033 mulheres) deu redução de 44,3%; **são duas análises diferentes, e a cifra de cada uma não é intercambiável.**
+
+### O comunicado e o artigo dizem coisas diferentes
+- **Comunicado da Lancet (29/1/2026):** "reduces the rate of breast cancer diagnosis by 12% in the years following" e "12% reduction in interval cancer diagnosis for the AI arm", mais "16% fewer invasive, 21% fewer large, and 27% fewer aggressive sub-type cancers".
+- **Artigo:** o desfecho é de **não inferioridade** (p = 0,41), o intervalo de confiança da razão inclui 1, e as contagens por subtipo são "descriptive". **Na réplica, os próprios autores escrevem que o ensaio "was not powered to detect a reduction in interval cancer rate".** O "12%" de manchete é razão pontual de um desfecho que o ensaio não foi calculado para provar.
+
+### O que os autores dizem (comunicado, citações supridas por eles)
+- **Jessie Gommers:** "Our study does not support replacing healthcare professionals with AI as the AI-supported mammography screening still requires at least one human radiologist to perform the screen reading, but with support from AI. However, our results potentially justify using AI to ease the substantial pressure on radiologists' workloads."
+- **Kristina Lång:** "introducing AI in healthcare must be done cautiously, using tested AI tools and with continuous monitoring in place to ensure we have good data on how AI influences different regional and national screening programmes and how that might vary over time." (Liga com o artigo 28.)
+- **Limitações declaradas:** um país, um tipo de aparelho de mamografia e um sistema de IA; radiologistas de experiência moderada a alta; raça e etnia não coletadas.
+
+### As três cartas e a réplica (Correspondence, 27/6/2026)
+1. **Salvatore Silipigni, Luca Soraci e Guido Gembillo (Messina e Cosenza, Itália)** sobre sobrediagnóstico: "For every 1000 women screened, AI detected 1·4 additional cancers, yet prevented only 0·2 interval cancers"; câncer de intervalo luminal A sem redução (30 contra 28) e carcinoma in situ de intervalo maior (7 contra 4); "76 screen-detected cancers versus 11 fewer interval cancers" (338 − 262 e 93 − 82, conta dos autores da carta); detecção +29% contra intervalo −12%; "Increased cancer detection should not be conflated with improved patient outcomes". Pedem acompanhamento em várias rodadas e dado de mortalidade. Declaram só vínculos não remunerados em sociedade de geriatria.
+2. **Yihang Chu, Chen Niu e Wenyi Jin (Wuhan, China)**, metodológica: margem de 20% larga e limite superior do IC (1,18) perto dela; pedem análises por protocolo e "as-treated"; erros agrupados por leitor e centro tratados como amostras simples; seguimentos heterogêneos (taxas por pessoa-tempo); a intervenção é "a behavioural workflow" que pode induzir **viés de automação**; pedem quantificar reconvocações atribuíveis à IA e mudanças de decisão.
+3. **Pratap Kumar Jena, Sabyasachi Shukla e Ramya Pinnamaneni (KIIT, Índia)**, sobre tempo de permanência pré-clínica e crescimento tumoral por idade.
+- **Réplica (Gommers, Hernström, Josefsson, Sartor, Schmidt, Hjelmgren, Larsson, Hofvind, Andersson, Rosso, Hagberg e Lång):**
+  - Concordam que "an increase in detection without a concomitant reduction in interval cancers might represent overdiagnosis" e que o sobrediagnóstico "needs to be carefully monitored".
+  - Dizem que o padrão observado não é "readily consistent with classic patterns", e sim um deslocamento para detecção mais precoce: câncer de intervalo não luminal A −27% depois de detecção +27% na triagem; luminal A sem redução, o que "could also reflect lead-time bias", com menos casos detectados no próximo ciclo esperados. Acompanhamento de várias rodadas "ongoing".
+  - Admitem que a taxa de intervalo é um substituto para mortalidade, e acrescentam: "waiting for mortality data should not delay careful implementation of AI-supported screening".
+  - **Sobre a intervenção:** "to evaluate AI as implemented in real-world screening, including its deliberate influence on radiologists' performance".
+  - A margem de 20% "was prespecified as an acceptable clinical increase in interval cancer rate relative to the workload reduction"; modelo misto "was not prespecified"; análise de sensibilidade com agrupamento por leitor deu estimativas semelhantes; análise por pessoa-tempo limitada pelo pequeno número de casos.
+- **Conflitos declarados na réplica:** Lång, subvenções institucionais; honorários de palestra da AstraZeneca; honorários de conselho consultivo da Siemens Healthineers; cofundadora da N23 Health (ultrassom de mama com IA). Solveig Hofvind dirige o BreastScreen Norway, que tem acordo de pesquisa com a **Screenpoint Medical**. Aldana Rosso trabalhou na LEO Pharma. **O MASAI usou o sistema Transpara (resumo de 2023); a ligação entre Transpara e a Screenpoint Medical é conhecimento meu e precisa de confirmação no texto completo.**
+
+### O Comment da Lancet Digital Health (3/2/2025)
+O pacote de informação dado ao leitor (marcas, escore de risco em decis, os 1,2% de maior risco como "extra high risk") "is likely to have contributed to the reported increase in cancer detection rate", mas "the contribution of individual components cannot be disentangled"; mudanças no fluxo "might yield different results". **O resultado do MASAI é de um pacote, e não de um algoritmo.**
+
+### O que isso muda no texto
+- **A pergunta do artigo deixa de ser "o MASAI provou?" e passa a ser "o que o MASAI escreveu antes, e o que ele não pode dizer".** Escreveu antes: não inferioridade de 20% no câncer de intervalo, a margem justificada pela redução de carga de trabalho. Não pode dizer: redução de câncer de intervalo, ausência de sobrediagnóstico, mortalidade.
+- **Os autores do ensaio dizem que ele não sustenta a substituição de pessoal**, e o braço 1 do EDITH testa exatamente a substituição do segundo leitor. O texto precisa desse contraste.
+- **O comunicado da Lancet é o exemplo da distância entre o que o ensaio foi calculado para provar e o que vira manchete.** Serve, com cuidado, para o fecho.
+- **Pendente:** o texto completo de Gommers e colegas e os textos de Lawrence (Cancer) e de Kerlikowske e colegas (Nature Reviews Clinical Oncology); o protocolo do EDITH; a fonte da fala de Stephen Harden.
