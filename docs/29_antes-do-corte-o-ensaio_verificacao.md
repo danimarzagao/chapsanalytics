@@ -52,3 +52,23 @@ Parágrafo de Warren et al. (*Nature Cancer* 2026) removido do corpo, com o Comm
 - **Divergência a registrar:** o NIHR diz que cada centro recebe um de "5 AI systems"; o comunicado da Warwick diz que "four AI systems" foram testados; o registro diz "one approved AI tool". O texto não afirma número de sistemas.
 - **Reconciliação parcial:** o resumo do NIHR escreve "final decisions ... made by standard human arbitration", sem "pelo menos dois". Não resolve o caso de leitura única sem divergência. Incluído na nota.
 - Duplicatas idênticas, sem novidade: Kerlikowske (540bbe03 = a7a3c4db) e a folha de informação v8.0 (cb9d509a = 74764993).
+
+## Protocolo do EDITH lido (29/11, madrugada)
+Fonte: PDFs baixados pela autora do portal do NIHR: protocolo v3.0 (11/11/2025, aprovação ética 13/11/2025) e v4.0 (19/5/2026, modificação SM01 aprovada em 22/6/2026). Li a v4.0; da v3.0 só confirmei o que mudou na frente e na estrutura (a seção "Interim two-arm phase" não existe na 3.0).
+
+**Conciliação "um ou dois especialistas" (parcial):** protocolo v4.0, justificativa da dissidência ativa: "In intervention arm 1 (AI is second reader), mammograms are read by one human reader and by AI. In intervention arm 2 ... low likelihood score ... read by one human reader. Arbitration practice will follow standard of care with decisions made by human readers." Arbitragem acionada por recall de leitor 1, leitor 2, IA ou ambos. Logo, a frase do registro "at least two human experts" vale para decisões que passam por arbitragem; o exame não reconvocado é visto por um humano. A leitura é minha, e a nota diz isso. O protocolo não a enuncia.
+
+**Mudanças no texto:**
+1. **Câncer de intervalo.** "Analysis of interval cancers and next screening round detected cancers is subject to receiving further funding"; cronograma: "Year 8: Interval cancer analysis (further funding will be required)". A primeira versão do texto fechava dizendo que o NHS escreveu margem, desfecho e vigilância. Isso era largo demais: o NHS escreveu margem e desfecho para a reconvocação (0,2 ponto percentual, ou 2 por mil, com PPIE) e a superioridade de 1 por mil na detecção; para o câncer de intervalo não há margem de não inferioridade nem verba assegurada. Fecho reescrito (regras 1.6, 1.14): os suecos escreveram margem e desfecho para o intervalo; o NHS, para a reconvocação, e deixou o intervalo para depois. Aviso inserido logo depois da lista de desfechos secundários.
+2. **"Cada centro roda os três braços"** (registro) passa a "deve rodar", com a fase interina de dois braços admitida no protocolo v4.0 (controle contra IA como apoio à dupla leitura, ou contra a triagem).
+3. **Todo exame passa por ao menos um leitor humano** e a arbitragem é humana: citado do protocolo.
+4. **Lide:** "a margem de dano escrita de antemão" trocado por "as regras de decisão escritas de antemão".
+5. **Comitês:** DMC se reúne ao menos uma vez por ano; CSMC revisa dados de segurança por centro a cada quatro meses. Entram no fecho como "quem olha o número".
+
+**Conferido sem mudança:** 660.000 (220.000 por braço), 193.619 por braço para 1 por mil com 90% de poder, 192.055 para a reconvocação; cluster médio de 36 mulheres; recrutamento em 25 meses com piloto interno de 9 meses; shadow mode antes de cada centro; pausa de centro pelo CSMC; pontuação "very high" (1% superior) vai à arbitragem; "the trial aims to take a similar approach to MASAI" (marcas acima de 70% de risco); atualizações do software de IA permitidas durante o ensaio.
+
+**Não usado, mas registrado:** pesquisa não publicada com cerca de 3.400 mulheres (comunicação pessoal de Jo Waller): só 6% sabiam que a mamografia costuma ser lida por ao menos dois leitores. Útil para a discussão do consentimento opt-out. O protocolo de consulta de setembro de 2023 no RCR teve 95 especialistas.
+
+**Divergência sobre o número de sistemas de IA** (NIHR: 5; Warwick: 4 testados; registro: um por centro) segue registrada e fora do texto.
+
+**Outros PDFs desta rodada:** `s41746-025-02130-y` (Kerlikowske et al., *npj Digital Medicine*, modelo de risco e raça) não trata de IA em leitura de mamografia e não foi usado. Hyams, Lowry e Kerlikowske, *Expert Rev Med Devices* 23(2) (2026), é revisão que cita o MASAI; li só o resumo e as menções a MASAI; não usado. O plano de gestão e acesso a dados do NIHR não foi lido além do cabeçalho.
