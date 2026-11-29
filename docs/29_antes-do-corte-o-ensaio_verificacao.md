@@ -36,3 +36,9 @@ Lawrence (*Cancer*), Kerlikowske e colegas (*Nat Rev Clin Oncol*) e o protocolo 
 - **Lawrence (*Cancer* 132(12): e70440):** é matéria de notícias sobre Gommers, não comentário. Lida; não citada.
 - **Segue pendente:** Kerlikowske e colegas (*Nat Rev Clin Oncol* 23(5):319–320; DOI 10.1038/s41571-026-01143-0), que não veio entre os arquivos.
 - **Atenção ao tamanho:** o corpo passou a 2.045 palavras (era 1.834). A pista de Warren cabe em corte se preferir manter o texto perto de 1.800.
+
+## Kerlikowske, Lowry e Miglioretti (*Nat Rev Clin Oncol* 23(5):319–320, 24/3/2026) lido
+- É Comment, não revisão pelos autores do MASAI. Aceita a troca margem por carga de trabalho ("a non-inferior outcome can be sufficient justification ... when it confers a clear ancillary benefit, such as reduced radiologist workload or cost savings") e delimita a aplicação: leitura dupla, mamografia digital bienal, reconvocação baixa; nos EUA, reconvocação de 8,3% a 10,3% e sem leitura dupla. Diz que detecção não deve ser critério único e que sobrediagnóstico pode chegar a 30% dos cânceres detectados (citando Ryser, *Ann Intern Med* 2022; não li a fonte).
+- **Dois números do comentário divergem do artigo de Gommers e não foram usados:** 106.934 mulheres (o artigo: 105.934) e reconvocação de 1,4% a 1,5% (o artigo: 2,1% e 1,9%; 1,5% é falso-positivo). Registrado na nota (regra 2.13).
+- Miglioretti é co-PI do PRISM (NCT06934239), na declaração de conflitos; está na nota.
+- Incorporado ao corpo em dois parágrafos curtos e à lista de referências. Pendência encerrada: restam só o protocolo do EDITH e a conciliação "um ou dois especialistas".
