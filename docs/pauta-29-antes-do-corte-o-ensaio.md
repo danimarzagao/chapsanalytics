@@ -134,3 +134,19 @@ O pacote de informação dado ao leitor (marcas, escore de risco em decis, os 1,
 - **Os autores do ensaio dizem que ele não sustenta a substituição de pessoal**, e o braço 1 do EDITH testa exatamente a substituição do segundo leitor. O texto precisa desse contraste.
 - **O comunicado da Lancet é o exemplo da distância entre o que o ensaio foi calculado para provar e o que vira manchete.** Serve, com cuidado, para o fecho.
 - **Pendente:** o texto completo de Gommers e colegas e os textos de Lawrence (Cancer) e de Kerlikowske e colegas (Nature Reviews Clinical Oncology); o protocolo do EDITH; a fonte da fala de Stephen Harden.
+
+## 10. Rodada de 29/11: relato de busca em navegador (fontes secundárias, não substitui a leitura)
+
+**Gommers e colegas.** O texto completo continua inacessível (a sessão do navegador não tinha acesso institucional; só o resumo abre). O resumo da Lancet confirma, sem novidade: 105.934 randomizadas entre 12/4/2021 e 7/12/2022, 19 excluídas, idade mediana 53,8 (IA) e 53,7 (controle); câncer de intervalo 1,55 (1,23–1,92) contra 1,76 (1,42–2,15), razão 0,88 (0,65–1,18; p = 0,41); invasivos 75 contra 89, T2+ 38 contra 48, não luminal A 43 contra 59 (descritivos); sensibilidade 80,5% (76,4–84,2) contra 73,8% (68,9–78,3), p = 0,031, consistente por idade e densidade e no invasivo, não no in situ; especificidade 98,5% nos dois, p = 0,88. Definição de câncer de intervalo e margem de 20% vêm do McMaster Plus (resumo secundário). Braços de 53.043 e 52.872 vêm do ASCO Post (secundário). **Seguem sem leitura: limitações e tabelas por braço.**
+
+**Lawrence.** Crossref: Leah Lawrence, "MASAI trial results support larger scale use of AI-supported mammography", *Cancer* 132(12): e70440, online 18/6/2026. Tipo de texto (notícia, comentário) não confirmado; **não citar como "segunda opinião" até confirmar.** O rascunho não o cita no corpo.
+
+**Kerlikowske, Lowry e Miglioretti.** "In what clinical settings are the MASAI trial results applicable?", *Nat Rev Clin Oncol* 23(5): 319–320, online 24/3/2026. Só o título foi visto.
+
+**EDITH.** Protocolo publicado: não encontrado (ISRCTN81384017 com "Protocol" desmarcado). Contato edith@warwick.ac.uk confirmado no registro. A tensão "pelo menos dois especialistas humanos" (página pública) contra "apenas um completa o mesmo processo" (comunicado) continua sem conciliação em fonte pública. Um agregador (secundário) dá status "Recruiting", início 1/5/2026, fim estimado 30/11/2028, o que concorda com o registro (primeira inclusão 1/5/2026) e **discorda do enquadramento "começou a recrutar em novembro de 2026" do lide**: em novembro começou a rodada de convites da primeira unidade, segundo o comunicado. **Ajuste pendente no lide: trocar "começou a recrutar" por formulação que não data o recrutamento (ex.: "começou a convidar").**
+
+**Harden.** Nenhuma fonte atribui declaração sobre o EDITH a Stephen Harden. Fica fora do texto (já está).
+
+**Halliday.** A nota do RCR responde ao "anúncio de financiamento"; o relato de navegador sugere que isso aponta para 4/2/2025. Minha leitura anterior registrou 16/5/2025 na própria página, mas o domínio do RCR está bloqueado nesta rodada e não consegui reabrir. **A data não foi reconfirmada; o corpo diz "maio de 2025". Reabrir a página e conferir a data antes de publicar.**
+
+**E-mail de Lång.** O endereço não apareceu nas buscas do navegador. **Conferir no PDF da réplica antes de usá-lo.**
