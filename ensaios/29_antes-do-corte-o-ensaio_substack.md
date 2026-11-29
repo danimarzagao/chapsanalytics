@@ -48,7 +48,7 @@ Na semana em que o EDITH começou a convidar as primeiras mulheres, a Bloomberg 
 
 Na Coreia do Sul, 549 dispositivos médicos com IA tinham aprovação regulatória no primeiro semestre de 2026, e só 49 eram cobertos pelo seguro nacional. "Regulatory approval does not necessarily mean a technology is needed in clinical practice", disse Seo Joon-beom, do Asan Medical Center.
 
-Antes de tirar o segundo leitor de qualquer processo, escreva três coisas: a margem de dano aceita em troca da redução de trabalho, o desfecho que mede esse dano e quem olha o número quando ele sair do esperado. Os suecos escreveram a margem e o desfecho antes de ver o resultado. O NHS escreveu margem e desfecho para a reconvocação, criou dois comitês de segurança, que se reúnem ao menos uma vez por ano e a cada quatro meses, e deixou o câncer de intervalo para uma análise que ainda depende de verba. Quem corta primeiro só consegue escrevê-las depois.
+Antes de tirar o segundo leitor de qualquer processo, escreva três coisas: a margem de dano aceita em troca da redução de trabalho, o desfecho que mede esse dano e quem olha o número quando ele sair do esperado. Os suecos escreveram a margem e o desfecho antes de ver o resultado. O NHS escreveu margem e desfecho para a reconvocação, criou dois comitês de segurança, que se reúnem ao menos uma vez por ano e a cada quatro meses, e deixou o câncer de intervalo para uma análise que ainda depende de verba. Quem corta primeiro, até onde encontrei, não as escreve.
 
 ---
 
