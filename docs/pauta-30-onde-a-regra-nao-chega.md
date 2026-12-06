@@ -245,3 +245,6 @@ Autores: Chase W. Hughes, "AI product leader" (23/9), e Gleb Tsipursky, CEO da D
 - A tabela da seção 10 ganha a linha de Washington em primária. Nenhuma célula da tabela é lida só em resumo, exceto as pautas sindicais (propostas) e o NYSNA.
 - A tese pode ter um segundo andar: objeto, destinatário e relógio dizem **onde a regra chega**; ação contra competência diz **o que ela enxerga**. As duas se apoiam em documentos lidos.
 - **Pergunta de risco (regras 1.3 e 1.5):** "regra na ação" contra "regra na competência" pode ser um dilema limpo demais. O Greenlight aprende com rastros de comportamento e propõe regras novas, o que é um canal de competência pela porta dos fundos. Nomear essa tensão no texto.
+
+## 13. Correção de atribuição (6/12, durante a escrita da primeira versão)
+No texto da *Inside Higher Ed* (Kathryn Palmer, 23/3), "Canvas's internal AI agent isn't equipped to stop it" é frase da repórter, e não de Zach Pendleton. A fala de Pendleton, arquiteto-chefe da Instructure, é "Asking AI if something came from AI is a recipe for disaster and disappointment". A seção 8.6 desta pauta atribuía as duas a Pendleton (erro vindo do resumo de agente) e fica corrigida aqui. Também: a frase "drafts rules from your documents and your agent's traces" é da página do produto Greenlight, e não do blog de Matt Wood.
