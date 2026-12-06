@@ -44,6 +44,7 @@ disponível da data de publicação, e não a data de publicação em si.
 | 27 | Contar cabeças | 14/11/2026 | `ensaios/27_contar-cabecas_substack.md` (versão publicada; Emerson Pinha viu a menção e agradeceu) · `docs/27_contar-cabecas_verificacao.md` |
 | 28 | O ônus de quem avisa | 22/11/2026 | `ensaios/28_o-onus-de-quem-avisa_final.md` (versão final para publicar; segunda rodada feita) · `docs/28_o-onus-de-quem-avisa_verificacao.md` · `docs/pauta-28-vigilancia-pos-implantacao.md` |
 | 29 | Antes do corte, o ensaio | 29/11/2026 | `ensaios/29_antes-do-corte-o-ensaio_final.md` (versão publicada; segunda rodada feita; `_substack.md` é o rascunho anterior) · `docs/29_antes-do-corte-o-ensaio_verificacao.md` · `docs/pauta-29-antes-do-corte-o-ensaio.md` |
+| 30 | O ouvido de fora | versão final de 6/12/2026 (publicação a confirmar) | `ensaios/30_o-ouvido-de-fora_final.md` (v4 da autora) · `ensaios/30_onde-a-regra-nao-chega_v3.md` e `_v2.md` (anteriores) · `docs/pauta-30-onde-a-regra-nao-chega.md` · `docs/30_criticas-v2-para-v3.md` · `docs/30_criticas-v3-para-v4.md` |
 
 Sem numeração explícita nos arquivos até o artigo 11. A numeração de 11 a 20 vem do nome
 dos próprios documentos.

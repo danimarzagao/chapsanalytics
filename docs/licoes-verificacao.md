@@ -497,3 +497,19 @@ A verificação da autora manteve a tese e derrubou duas premissas:
 - **Uma reportagem secundária errou data e veículo (regra 3.2).** A Mundo RH situa o recuo do CEO da Klarna em setembro de 2025 e na Reuters. As reportagens que li datam a fala de maio de 2025 e a atribuem à Bloomberg. A primeira versão do artigo repetiu a Mundo RH. Uma frase de um terceiro, citada por um veículo, vai até o veículo que a colheu.
 - **A cobertura brasileira leu um dado global como nacional (regras 3.2 e 2.1).** Os 64% e 77% atribuídos a "empresas brasileiras" vêm do total global da Avanade, e os 77% medem outra coisa.
 - **O próprio livro também contou cabeças sem fonte.** A frase "Call centers já reduziram headcount em 30% a 40%" foi para a errata (regra 3.19 aplicada ao próprio texto).
+
+## Artigo 30, "O ouvido de fora" (6/12/2026)
+
+Quatro versões no mesmo dia. A v2 era minha; a v3 e a v4 são da autora, com duas rodadas de
+crítica registradas em `docs/30_criticas-v2-para-v3.md` e `docs/30_criticas-v3-para-v4.md`.
+Viraram regra: 1.22 a 1.27, 2.14, 2.15, 3.22 a 3.24, a nota de estrutura na seção 4.2 e a linha
+sobre colchetes de pendência na seção 5.
+
+- **Generalização além do corpus (1.22).** Seis documentos de uma semana viravam "a regra" no título e no fecho.
+- **Grade sem origem e sem consequência (1.23).** As três perguntas da v2 deixavam a lei de Washington parecer completa. Com Bovens e a coluna de consequência, a fraqueza dela ("sem dente novo") e a força do padrão de escolas (revogação com anúncio) ficaram visíveis.
+- **Régua própria (1.24).** A contagem dos quatro parâmetros do livro em três textos foi rebaixada a indício, com os três vieses no corpo.
+- **Causalidade no caso Einstein (1.26).** "A regra que funcionou" era notificação de empresa privada e de licenciadora de nome.
+- **Achado disperso (1.27).** Quem opera sabe onde o agente erra e não tem dever e endereço ao mesmo tempo. Estava nos dados da v2 e não estava nomeado.
+- **Número de fornecedor (2.14, 2.15, 3.22).** A autora aprofundou o 72% da Imprivata com a pesquisa da Wolters Kluwer e a sobreposição mínima de 58%, e achou deriva de citação no mesmo levantamento.
+- **Atribuição errada vinda de resumo de agente (3.23).** Frase da repórter atribuída à fonte; corrigida antes da v2 sair.
+- **Exemplo profissional descartado (3.24).** Por risco de conflito com o empregador.

@@ -133,6 +133,47 @@ justamente o critério que o marco de Singapura trata como fator próprio. Recon
 modelo no texto alheio é o momento de maior viés de confirmação: a convergência tem de ser
 contada elemento a elemento, e a ausência vira achado.
 
+
+**1.22 Corpus de conveniência se declara, e a tese fica do tamanho dele.**
+Caso de origem: o artigo 30 ("O ouvido de fora") comparava seis documentos lidos numa semana, e
+o título e o fecho falavam de "a regra". Declarar no corpo que o corpus é de conveniência e
+restringir a afirmação a "estes seis". Seleção forte é outra coisa: protocolo explícito (período,
+jurisdições, tipo de documento) com a lista de excluídos e o motivo.
+
+**1.23 Grade de análise tem origem e cobre a consequência.**
+Caso de origem: as "três perguntas" do artigo 30 (a quem se aplica, a quem se reporta, em quanto
+tempo) apareciam como evidentes e deixavam de fora a consequência, justamente onde a lei de
+Washington era fraca e o padrão de escolas era forte. Ancorar a grade em literatura (no caso,
+Bovens, 2007: ator, fórum, dever de explicar, julgamento, consequência), marcar como da autora
+o que for acréscimo, e preferir a tabela que deixa a comparação auditável pelo leitor. Célula que
+não foi examinada diz "não examinado", e não "omisso".
+
+**1.24 Régua própria aplicada a texto alheio produz indício, não achado.**
+Caso de origem: a contagem dos quatro parâmetros do livro em três textos de terceiros. Três vieses
+a nomear no corpo: a régua é da autora, o n é pequeno e de naturezas diferentes, e a contagem é de
+vocabulário (o mesmo conceito pode vir como "edge cases", "out-of-distribution", "drift"). Para
+virar achado: livro de códigos com sinônimos, corpus maior e dois codificadores com concordância
+medida.
+
+**1.25 Tese de ausência define o que contaria como contraexemplo e nomeia os prováveis antes de publicar.**
+Caso de origem: "nenhuma regra pergunta o que o agente sabe" pedia teste contra o NIST AI RMF,
+o artigo 15 do AI Act e a ISO/IEC 42001. Sem a definição do que contaria como "perguntar", todo
+contraexemplo vira "não é bem isso". Os prováveis vão para uma seção de objeções no corpo, e a
+leitura deles é tarefa da segunda rodada, não pendência publicada (regra 3.6).
+
+**1.26 Antes de dizer que "a regra funcionou", identifique o instrumento.**
+Caso de origem: o agente Einstein saiu do ar por notificações de cessação da dona da plataforma e
+da licenciadora do nome, e não por regra pública sobre IA. Lei, contrato, termo de uso, direito de
+marca e controle técnico têm forças diferentes. Quando o fundamento jurídico não foi lido, a frase
+é "leio que" e a lacuna vai para a nota.
+
+**1.27 Diga quem paga a conta e que decisão sai do texto.**
+Caso de origem: a versão 2 do artigo 30 descrevia onde cada regra parava e não dizia quem arca com
+isso. O achado de maior valor (quem sabe onde o agente erra é quem opera, e essa pessoa não tem
+dever e endereço ao mesmo tempo) estava disperso nos dados. Nomear o achado, e terminar com
+implicação por leitor (conselho, gestor, usuário, estudante, fornecedor): a decisão de
+segunda-feira e o risco de não tomá-la. Recomendação é marcada como recomendação, e não como achado.
+
 ---
 
 ## 2. Regras de números
@@ -200,6 +241,19 @@ não sobrevive.
 Caso: os autores escrevem 27 minutos; minha conta de relógio dava 28, porque eu media até o
 instante seguinte. Substituir silenciosamente o número deles pelo meu parece erro, não
 precisão. Ou explico a diferença, ou uso o deles.
+
+
+**2.14 Aritmética sobre percentuais agregados declara a premissa da base.**
+Caso de origem: 72% (agentes sem aprovação) e 86% (confiantes no controle) da mesma pesquisa dão
+sobreposição mínima de 58% (a + b − 100), cerca de 145 de 250. A conta só vale se os dois
+percentuais tiverem a mesma base e os mesmos respondentes, e a pesquisa não publica a base de cada
+número. Escrever como cálculo da autora, com a premissa explícita na nota.
+
+**2.15 Número de pesquisa de fornecedor entra como sinal de existência, não como medida de tamanho.**
+Caso de origem: Imprivata (n = 250, vende controle de identidade) e Wolters Kluwer (n = 518, vende
+apoio clínico). Duas pesquisas em andares diferentes (diretoria e plantão) ficam lado a lado, sem
+somar nem comparar tamanhos, com patrocinador, executor, amostra e o que não foi divulgado
+(redação das perguntas, datas de campo, margem de erro).
 
 ---
 
@@ -320,6 +374,22 @@ na data em que escreve (regras 2.9 e 3.6).
 Caso: atribuí a análise do Mattos Filho aos quatro advogados listados como profissionais da
 prática; a autoria registrada é outra. Na dúvida, atribua à instituição.
 
+
+**3.22 O mesmo levantamento com números diferentes é deriva de citação.**
+Caso de origem: a pesquisa da Wolters Kluwer circula como 17%, "quase 20%" e 58%. Usar o
+comunicado ou o relatório, registrar a deriva na nota e deixar fora o número que não está na fonte.
+
+**3.23 Em reportagem, separe a narração do repórter da fala da fonte.**
+Caso de origem: "Canvas's internal AI agent isn't equipped to stop it" é frase da repórter da
+*Inside Higher Ed*, e o resumo atribuiu a Zach Pendleton, que disse outra coisa ("recipe for
+disaster and disappointment"). Conferir no texto quem fala em cada aspa, sobretudo quando a
+informação chegou por resumo de agente.
+
+**3.24 Exemplo do trabalho profissional da autora passa antes por checagem de conflito.**
+Caso de origem: o parágrafo sobre tratamento de desvio de processo na indústria farmacêutica, como
+modelo de canal com dever e endereço, foi descartado pela autora por risco de conflito com o
+empregador. Na dúvida, o exemplo fica fora, e quem decide é a autora.
+
 ---
 
 ## 4. Regras de forma
@@ -382,6 +452,19 @@ lexical em português, frases-contêiner, referências fantasma e MATTR. O skill
 instrumento; só critério.
 
 ---
+
+**Estrutura que funcionou no artigo 30** (versões 3 e 4, da autora):
+- Abrir pelo paradoxo, e não pelo caso mais completo: o agente derrubado por um nome vem antes da
+  lei estadual.
+- Uma tabela absorve a comparação de muitos documentos; a prosa interpreta. Seções em que cada
+  documento ganha um parágrafo de densidade parecida ("seção de tour") cansam.
+- Hipótese vinda de outra área (Polanyi, o canto) entra marcada como extensão da autora. A
+  analogia se ancora em experiência própria, em primeira pessoa, e não em afirmação geral sobre o
+  campo de onde vem.
+- O corpo fica assertivo; as ressalvas de método vão para uma seção nomeada ("Objeções que ainda
+  não respondi") e para a nota.
+- Implicação por leitor em parágrafos com rótulo, e negrito só no rótulo.
+- O título nasce do conceito central do texto ("O ouvido de fora"), plantado no lide.
 
 ### 4.3 O que estava no skill e eu tinha ignorado
 
@@ -458,6 +541,9 @@ Regras duras, sem exceção:
 - primeira pessoa, sempre, e a primeira pessoa é a da autora;
 - nada sobre ambiente de execução, proxy, bloqueio de domínio, ferramenta ou agente;
 - nada de numeração de pendências de rascunho, nem de inferências já descartadas;
+- nada de colchetes de pendência ("[A VERIFICAR]", "[conferir paginação]") no corpo ou nas
+  referências da versão final: ou a pendência foi resolvida, ou a frase sai, ou vai para a nota como
+  "não consegui verificar";
 - o que entra é o que a fonte diz, o que não foi possível conferir, e o que mudou desde a
   versão anterior.
 
