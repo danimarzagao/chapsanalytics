@@ -95,3 +95,16 @@ Cada crítica conferida contra a fonte antes de aplicar.
 - **C4/C5** Citações de Seo Joon-beom e do protocolo: conferidas nesta sessão nos PDFs; o relatório não as reabriu.
 - **B2** Tese antecipada: não aplicada, decisão da autora.
 - **Frase final:** o relatório propõe "Nas decisões de corte que encontrei, nenhuma as publica". Mantida a que a autora adotou ("Quem corta primeiro, até onde encontrei, não as escreve.") até ela decidir.
+
+## Versão publicada (v3 da autora) comparada com o rascunho anterior
+Arquivo: `ensaios/29_antes-do-corte-o-ensaio_final.md`. Corpo de 2.436 palavras; voz.py dentro dos alvos (desvio-padrão 13,3; 5,3% de frases com até 8 palavras; 0 referências fantasma; 2 frases-contêiner em triagem).
+
+**Mudanças da autora em relação ao rascunho:** linha de assinatura; "Só que" no parágrafo do intervalo sem verba; "análogo mais próximo" do segundo braço; "e a redução veio" com a amostra de 100 mil e o 0,48 por mil; "o ensaio mostra que a IA não piora o câncer de intervalo, e não mostra que melhora"; "Eu a trato como pista, e não como resultado" (sobre o 12%); lista do EDITH reformulada; Coreia em "Minha hipótese é que...", com a ressalva de que a reportagem não trata disso; parágrafo novo sobre Murch; fecho como hipótese ("pode estar errada"); pergunta ao leitor depois do fecho; nota e referências atualizadas (Kerlikowske, Murch).
+
+**Murch (conferido nesta sessão por busca, só em fontes secundárias):** emoção 51%, história 23%, ritmo 10%, trajeto do olhar 7%, plano bidimensional da tela 5% e espaço tridimensional da ação 4%; "de baixo para cima" quando é preciso sacrificar. Fontes: página RTF 318 da Universidade do Texas, No Film School, StudioBinder, PremiumBeat, Artlist. Consistentes entre si; **o livro não foi aberto**, e a nota diz isso. Edição de 2001 (Silman-James) e página seguem por conferir. Um texto do No Film School contesta o peso do trajeto do olhar; é opinião do autor dele e não altera o que o parágrafo afirma.
+
+**Pontos apontados à autora:**
+1. "o ensaio mostra que a IA não piora o câncer de intervalo": não inferioridade com margem de 20% permite piora de até 20% (limite superior 1,18). Formulação mais estreita (regra 1.14): "não o piora além da margem de 20%".
+2. Dois finais depois do fecho (regra 1.15): o parágrafo das três coisas e a pergunta ao leitor.
+3. "quem corta primeiro" no fecho ainda se apoia na SAP, que o próprio texto diz ser um plano não decidido; a hipótese está declarada como tal, o que mitiga.
+4. "hipótese" aparece duas vezes seguidas no parágrafo da Coreia ("Minha hipótese é... a hipótese é minha").
