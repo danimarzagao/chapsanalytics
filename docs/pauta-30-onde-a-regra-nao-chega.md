@@ -184,3 +184,21 @@ Leituras que a tabela sustenta, se confirmadas:
 3. **O relógio é a célula mais vazia.** O prazo fixo está no parecer (12 meses) e em Washington; no resto, é elástico ou inexistente.
 
 **Ressalvas:** (a) cada "nenhum" é afirmação de ausência restrita ao documento lido (regra 2.9); (b) a premissa "detectores falham contra agentes" é de reportagem e do Instructure, não de teste independente; (c) a tabela só vira argumento se mostrar, em ao menos um caso, a regra que chega (Washington é o candidato, com resumo, a ser lido no texto da lei).
+
+## 11. Rodada de 6/12 (noite): AWS re:Invent (quatro documentos lidos)
+
+Arquivos: central de notícias da Amazon ("2026 AWS re:Invent News Briefing", aboutamazon.com, impressa em 6/12; **fonte da própria empresa**), SiliconANGLE ("Proof beats promises: five takeaways from Matt Garman's AWS re:Invent keynote", atualizada em 2/12), iTWire (balanço) e IT Pro (Ross Kelly, 1/12). Trecho do blog técnico do Greenlight não foi enviado; o link citado pela SiliconANGLE é aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/.
+
+- **O que a AWS diz (primária, da empresa):** "AWS Greenlight in preview, a first-of-its-kind automated reasoning service that keeps agents within bounds and on task ... **Organizations define the rules their agents must follow using natural language, and AWS Greenlight uses automated reasoning to turn them into deterministic rules that get followed every time.**" A regra é escrita pelo cliente; o fornecedor entrega o cumprimento.
+- **Estado:** Greenlight "in preview"; Bedrock Gateway e smart routing em "gated preview" (a AWS fala em "dollar budget" por usuário, grupo ou função, com o orçamento restante exibido na resposta, e iTWire diz que a economia de custo é de 40% a 50% pela afirmação da AWS). IAM for agents e AWS Assurance também aparecem no briefing; Continuum cobre agentes. **A disponibilidade geral e a abrangência por região não constam nos documentos lidos.**
+- **O próprio comentário setorial reconhece o limite (SiliconANGLE):** "Greenlight can prove that an agent stayed within the rules. It can't prove the agent did the job well, and the rules are only as good as the people who write them." O argumento de Garman: "A 0.1% error rate across 1,000 loops equates to about a 35% success rate" ("I don't think any of us would say we can trust an agent to run autonomously across high-stakes work with only a 35% chance of being right"). Barbara Karuth-Zelle (COO, Allianz SE): duas perguntas antes de qualquer ação do agente, "What exactly is it allowed to do, and can you prove it to an auditor?", e "a prompt is not a control, but a policy is".
+- **IT Pro:** os lançamentos chegam "at a critical time", com "a series of incidents and breaches involving agents" no verão e custo de tokens em alta; cita a SANS (abril de 2026): 76% das organizações relataram crescimento acentuado de identidades não humanas.
+- **Escopo declarado do Greenlight:** nos textos lidos, ele "keeps agents within bounds", mas **nada diz se vale para agentes que não rodam na AWS.** Afirmação de ausência restrita a estes documentos.
+
+**Consequência para a tabela da seção 10.** A linha do fornecedor ganha elementos verificáveis:
+| Regra | Objeto | Destinatário | Relógio ou sanção | Lido em |
+|---|---|---|---|---|
+| AWS Greenlight (prévia) | agentes sob a plataforma (a confirmar); a regra é escrita pelo cliente em linguagem natural | o motor de regras, que bloqueia; Assurance coleta evidência de auditoria | cumprimento imediato por design ("deterministic"); disponibilidade em prévia | fornecedor e imprensa; **blog técnico não lido** |
+
+Ponto de argumento: o motor resolve o **cumprimento** e entrega a **autoria** da regra ao cliente. A pergunta que o artigo faz (quem escreve a regra) fica sem resposta no produto, e o comentarista especializado diz o mesmo. É também a deixa para o livro: o cap. 4 §4 dá ao gestor os quatro parâmetros para escrever essa regra; o Greenlight não os traz.
+Ressalvas: tudo é voz de fornecedor ou da imprensa de tecnologia do evento (regra 1.4); "preview" não é produto em produção; as citações de Garman e de Karuth-Zelle são de palestra, não de documento técnico.
