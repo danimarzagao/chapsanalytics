@@ -9,7 +9,7 @@ Quem escreve a regra do agente, como ela é feita cumprir e onde deixa de valer.
 | Regime | Quem escreve | Como cumpre | Onde não chega (a verificar) |
 |---|---|---|---|
 | Motor do fornecedor (AWS re:Invent, 1 a 4/12: Greenlight, gateway de orçamento do Bedrock, IAM para agentes) | fornecedor | engine fora do agente bloqueia a ação | só dentro da plataforma; maior parte em prévia |
-| Contrato sindical (AFT/UFT com Anthropic em 10/11 e Microsoft em setembro; NYSNA em Nova York) | sindicato e empresa | AFT: obrigações vinculantes; NYSNA: "meet and discuss in good faith" | AFT cobre só o Claude for Teachers, não o claude.ai nem ferramentas de terceiros; NYSNA manda conversar, não bloqueia (Montefiore) |
+| Contrato sindical (AFT/UFT com Anthropic em 10/11 e Microsoft em setembro; NYSNA em Nova York) | sindicato e empresa | AFT: obrigações vinculantes; NYSNA: "meet and discuss in good faith" (citação do WSWS, ver seção 7; texto do contrato não público) | AFT cobre só o Claude for Teachers, não o claude.ai nem ferramentas de terceiros; NYSNA manda conversar, não bloqueia (Montefiore) |
 | Norma profissional (CFM 2.454, em vigor desde 26/8; CNE/CP 15/2026, homologado em 10/11; lei de Washington, 11/6) | conselho ou estado | vigência e sanção | CFM: direito de desligar e dever de relatar, sem destinatário nem prazo (artigo 28); CNE e Washington: a verificar |
 | Certificação (Joint Commission, 1/6; CHAI, 27/5) | acreditadora | voluntária | avalia a organização, não o produto nem o caso de uso; 72% com agentes sem aprovação (Imprivata, n=250, "ao menos ocasionalmente", fornecedor de identidade) |
 
@@ -63,3 +63,28 @@ Numeração de capítulos e seções idêntica à da 1ª edição (9/6/2026). Mu
 - Cada célula da tabela é afirmação de ausência ("não chega") e exige o texto aberto (regra 2.9).
 - "Lista bonita" (regra 1.3): a tabela só vira argumento se o padrão da migração for demonstrado com ao menos um caso por regime.
 - Comparação EUA e Brasil: regimes diferentes (contrato, certificação e fornecedor nos EUA; conselho e parecer no Brasil). Dizer isso no texto, e não comparar como se fosse a mesma régua (regra 2.1).
+
+## 7. NYSNA: o que a busca da autora (6/12) encontrou
+
+**Texto integral da cláusula: não está público.** Os contratos ficam na área de membros do site do NYSNA, atrás de login. A busca interna por "artificial intelligence" não retornou nada, e não há PDF público. Nenhum e-mail foi enviado ao sindicato; isso depende da autora.
+
+**O que existe são resumos de imprensa, e eles divergem:**
+
+| Fonte | O que reporta | Observação |
+|---|---|---|
+| WSWS (10/7), [link](https://www.wsws.org/en/articles/2026/07/10/olwf-j10.html) | NewYork-Presbyterian: gestão e NYSNA "will meet and discuss, in good faith, methods to avoid such impacts" se a IA reduzir o quadro; enfermeiro que discordar de recomendação de IA pode usar o julgamento clínico. Afirma que o NYSNA pedia em setembro "mutual agreement" para qualquer piloto ou mudança, e abriu mão disso no acordo com o Montefiore de 9/2; restou notificar antes de implantar ou pilotar. | Veículo abertamente crítico ao NYSNA. Única fonte das citações literais. |
+| Resumos de imprensa (Gothamist e outros) | Mount Sinai: IA deve apoiar os enfermeiros, e o hospital avisa o sindicato antes de implantar tecnologia que afete a prática. Montefiore: o enfermeiro pode sobrepor decisões de IA; se a IA causar "diminuição" de postos, a gestão se reúne com o sindicato para discutir como evitar. | Paráfrases; sem redação contratual. |
+| nurse.org e [ASRN](https://www.asrn.org/journal-advanced-practice-nursing/3541-hospital-ai-governance-excludes-nurses-who-catch-what-algorithms-miss.html) | O contrato proíbe usar IA para substituir enfermeiros, puni-los ou decidir quadro. | **Contradiz as outras fontes e o caso dos 12 enfermeiros.** Tratado como não verificado. |
+| Bloomberg Law e NYSNA (reclamação) | O sindicato alega que o Montefiore violou o contrato e uma "technology clause" que exige reunião se a IA reduzir o quadro. O hospital chama as alegações de "inaccurate and misleading". | A redação exata é justamente a cláusula em disputa. |
+
+**Consequências para o texto:**
+1. Nenhuma frase pode apresentar a cláusula como texto estabelecido. Formulação possível: "segundo o WSWS, que cita o contrato do NewYork-Presbyterian, as partes 'will meet and discuss...'". Atribuir (regra 3.4) e dizer que o texto integral não é público.
+2. O que se sustenta sem o contrato: existe uma reclamação formal; o sindicato alega violação; o hospital contesta; e as fontes secundárias descrevem o mesmo contrato de duas maneiras opostas (obriga a conversar contra proíbe a substituição). Esse conflito entre resumos é fato verificável e entra como anomalia (regra 1.3), com a pergunta em aberto.
+3. A leitura "a cláusula manda conversar, não bloqueia" deixa de ser a base da célula do NYSNA. Passa a ser uma hipótese condicionada ao WSWS. O argumento de que o contrato sindical cobre menos do que parece apoia-se mais firme no caso da AFT (escopo limitado ao Claude for Teachers, em fonte secundária de imprensa especializada, a confirmar no texto do padrão).
+4. Um regime cujo texto o leitor não pode abrir é um achado próprio, de alcance estreito: a regra existe para os filiados e não é auditável por quem está fora do sindicato. Dizer isso sem generalizar para contratos coletivos em geral (regra 1.14).
+
+**Rotas ainda abertas para o texto ou sua confirmação:**
+- Comunicados de ratificação do NYSNA e cobertura de Gothamist e do New York Times sobre o acordo com Mount Sinai e Montefiore, para citações com redação contratual.
+- A reclamação formal, se o sindicato publicou o documento ou o resumo.
+- Pedido ao NYSNA (assessoria de imprensa) da cláusula de tecnologia ou de confirmação da redação. **Aguarda decisão da autora antes de qualquer envio.**
+- Pergunta ao hospital (Montefiore) sobre a cláusula e sobre a alegação de que os postos foram eliminados por causa da IA.
