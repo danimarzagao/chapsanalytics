@@ -21,10 +21,12 @@ Fui ver se o padrão se repetia em outros casos de fraude ou de erro feitos com 
 | Caso | O que revelou | O que provou |
 |---|---|---|
 | Declaração médica, 4ª Vara do Trabalho de Diadema (sentença de 6/12/2026) | Conversa no ChatGPT, achada em acesso autorizado | E-mail à clínica, depois ofício do juízo |
-| Jurisprudência inventada, Sexta Turma do TST (março de 2026) | Consulta do gabinete aos cadastros de processos e de jurisprudência | A mesma consulta; multa de 1% à empresa e ao advogado |
+| Julgados inexistentes nas contrarrazões, Sexta Turma do TST (julgamento de 25/2/2026) | O gabinete estranhou os dados de identificação dos julgados e não os achou nos sistemas do tribunal | Certidões do cadastro de processos e da coordenadoria de jurisprudência; multa de 1% à empresa e de 1% ao advogado |
 | Jurisprudência inventada, Quarta Turma do STJ (AREsp 3.010.133, junho de 2026) | Não está nas peças públicas; o processo corre em segredo de justiça | O acórdão "enumerou cada uma das referências jurisprudenciais reputadas fictícias"; multa de cinco salários mínimos |
 | Comando oculto para a IA do tribunal, Primeira Turma do STJ (AREsp 3.095.458) | Certidão da secretaria comparando a camada de texto do arquivo com a página visível | A mesma comparação; a IA do tribunal não sinalizou nada |
-| Celular com IA aberta no tema da redação, Enem em Araçatuba (8/11/2026) | O fiscal, que achou o aparelho sob a carteira | A tela aberta e a confissão |
+| Celular com IA aberta no tema da redação, Enem em Araçatuba (8/11/2026) | O fiscal, que achou o aparelho sob a carteira | A tela aberta, segundo a Polícia Militar |
+
+No caso do TST, o acórdão não afirma que houve IA. Fala na "eventual utilização de ferramentas de inteligência artificial" e pune a criação de julgados com ou sem ferramenta, e um deles era atribuído a um ministro aposentado com data posterior à aposentadoria. A manchete da cobertura falou em jurisprudência "criada por inteligência artificial". O tribunal não disse isso.
 
 No caso do comando oculto, os advogados esconderam na petição dois blocos de 1.576 caracteres em corpo 0,8, um em branco sobre branco e outro na cor da faixa do rodapé, para que a ferramenta de triagem do tribunal os lesse e o ministro não. A certidão da Secretaria de Processamento de Feitos registrou "conteúdo textual presente na camada de texto do arquivo e ausente da renderização visual da página". Nos testes, a ferramenta de IA do STJ tratou os comandos como texto comum. A multa, de R$ 20 mil, veio mesmo assim, porque "a violação ao dever de lealdade configura-se com a conduta, independentemente da aptidão do meio utilizado". Quem pegou foi um servidor comparando duas versões do mesmo registro.
 
@@ -74,11 +76,11 @@ A IA tornou barato fazer um documento parecer verdadeiro. Não tornou mais caro 
 
 ## Nota de verificação
 
-**Lido na fonte primária.** A sentença da 4ª Vara do Trabalho de Diadema no processo 1000620-89.2026.5.02.0264, assinada em 6 de dezembro de 2026. As peças públicas do AREsp 3.010.133/MG no STJ: o acórdão do agravo interno, de 1º de junho de 2026, o acórdão dos embargos de declaração, de 14 de setembro, e a decisão de 1º de dezembro sobre os embargos de divergência. A decisão do STJ no AREsp 3.095.458, sobre o comando oculto. A notícia do STJ de 20 de outubro de 2026 sobre esse caso. Os dois comunicados da Emburse de 23 de junho de 2026, com a metodologia. O blog da AppZen sobre detecção de recibos. O Parecer CNE/CP 15/2026, lido para o artigo 30. A base de casos de Damien Charlotin, na cópia em CSV de 13 de dezembro de 2026. O capítulo 9 de *O Trabalho que Vem* (Marzagão, 2026), seção 1, relido para este texto.
+**Lido na fonte primária.** A sentença da 4ª Vara do Trabalho de Diadema no processo 1000620-89.2026.5.02.0264, assinada em 6 de dezembro de 2026. As peças públicas do AREsp 3.010.133/MG no STJ: o acórdão do agravo interno, de 1º de junho de 2026, o acórdão dos embargos de declaração, de 14 de setembro, e a decisão de 1º de dezembro sobre os embargos de divergência. A decisão do STJ no AREsp 3.095.458, sobre o comando oculto. O acórdão da Sexta Turma do TST no RR-0000284-92.2024.5.06.0351, julgado em 25 de fevereiro de 2026. A notícia do STJ de 20 de outubro de 2026 sobre esse caso. Os dois comunicados da Emburse de 23 de junho de 2026, com a metodologia. O blog da AppZen sobre detecção de recibos. O Parecer CNE/CP 15/2026, lido para o artigo 30. A base de casos de Damien Charlotin, na cópia em CSV de 13 de dezembro de 2026. O capítulo 9 de *O Trabalho que Vem* (Marzagão, 2026), seção 1, relido para este texto.
 
-**Lido em reportagem.** *Exame* e *Migalhas*, sobre a sentença de Diadema. *Convergência Digital*, 10 de março de 2026, sobre a Sexta Turma do TST. *Accounting Today* (Chris Gaetano, 23 de junho de 2026), com os dados da AppZen. *O Liberal*, 9 de novembro de 2026, sobre o Enem em Araçatuba. Stacker, 30 de julho de 2026, sobre a pesquisa da Kolmogorov Law.
+**Lido em reportagem.** *Exame* e *Migalhas*, sobre a sentença de Diadema. *Accounting Today* (Chris Gaetano, 23 de junho de 2026), com os dados da AppZen. *O Liberal*, 9 de novembro de 2026, sobre o Enem em Araçatuba. Stacker, 30 de julho de 2026, sobre a pesquisa da Kolmogorov Law, na versão original da agência.
 
-**O que não li.** O voto do agravo interno no AREsp 3.010.133, porque o processo corre em segredo de justiça. A decisão da Sexta Turma do TST na íntegra. O relatório completo da AppZen e o questionário da Emburse.
+**O que não li.** O voto do agravo interno no AREsp 3.010.133, porque o processo corre em segredo de justiça. O relatório completo da AppZen e o questionário da Emburse.
 
 **O que não consegui verificar.** Por que a empresa de Diadema procurou documentos no computador em 30 de março: a sentença não diz. Como a Quarta Turma do STJ identificou os precedentes inexistentes. A taxa de acerto dos sistemas de detecção de recibos e de candidatos falsos.
 
@@ -104,7 +106,7 @@ BRASIL. Tribunal Regional do Trabalho da 2ª Região. 4ª Vara do Trabalho de Di
 
 CHARLOTIN, Damien. *AI Hallucination Cases*. Base de dados, cópia de 13 dez. 2026.
 
-CONVERGÊNCIA DIGITAL. *TST vê má-fé e multa empresa de telecom e advogado por jurisprudência falsa criada por inteligência artificial*. 10 mar. 2026.
+BRASIL. Tribunal Superior do Trabalho. RR-0000284-92.2024.5.06.0351, Sexta Turma, julgado em 25 fev. 2026.
 
 EMBURSE. *Four in ten U.S. employees have used AI to generate fake expense receipts* e *Over a quarter of UK employees admit to using AI to generate or manipulate expense receipts*. Comunicados, 23 jun. 2026.
 
