@@ -48,3 +48,30 @@ Diante da fraude feita com IA, as organizações reagem vigiando a ferramenta (l
 ### AppZen e Accounting Today (leitura parcial)
 - Accounting Today (Chris Gaetano, 23/6/2026): 70,8% em meados de maio de 2026, com base em 1.471 recibos de IA, 745 empregados, 174 empresas, US$ 148.143; recibos de modelo eram 95% a 100% dos pegos pela regra "fake receipt check" um ano antes e 29% em maio; virada em abril de 2026; o texto ressalva que o número não significa que a fraude com IA cresceu na mesma proporção.
 - **Contraexemplo à tese (regra 1.3):** a AppZen diz que pega os recibos de IA com "multi-layered AI models". Aqui quem pega é outra IA, segundo o próprio fornecedor. Entra no texto como anomalia, atribuída.
+
+## Rodada de 13/12 (noite): demais documentos do zip (resumo de agente; conferir trechos usados)
+
+### O padrão se sustenta, com contraexemplos
+| Caso | O que revelou | O que provou |
+|---|---|---|
+| Diadema | conversa no ChatGPT, achada em acesso autorizado | conferência com a clínica (e-mail, depois ofício) |
+| TST, 6ª Turma (10/3/2026, relator Fabrício Gonçalves) | "Nenhum deles foi localizado em consulta ao Núcleo de Cadastramento Processual (NCP) nem à Coordenadoria de Jurisprudência (CJUR)" | apuração do gabinete; multa de 1% à empresa e ao advogado; ofícios à OAB e ao MPF |
+| STJ, AREsp 3.095.458 | certidão da Secretaria de Processamento de Feitos (camada de texto contra página visível) | atributos do arquivo; o STJ Logos não sinalizou |
+| STJ, REsp 2.256.731 (6ª Turma, Og Fernandes, 1/9/2026) | "a equipe do relator... encontrou um texto escrito em fonte branca" | idem |
+| Enem, Araçatuba (8/11) | fiscal achou o celular sob a carteira | tela aberta e confissão (fonte: PM via O Liberal) |
+| SEFAZ-GO (17/5) | fiscalização e detector de equipamentos eletrônicos | confissão |
+| CNU | gabaritos idênticos (estatística) | investigação da PF |
+| KnowBe4 (via NYSBA) | alerta do centro de operações de segurança | investigação com FBI e Mandiant |
+
+**Contraexemplos (regra 1.3):** AppZen diz que detecta com modelos de IA, metadados, duplicidade, aritmética e comparação com recibos do mesmo comerciante (autodeclaração); Amazon, "AI-driven anomaly detection with manual review" e latência de digitação (via NYSBA); Emburse diz que "the only effective defense is AI-powered prevention and detection" (Michele Shepard, CRO), sem caso. **IA como detector recusada ou falha:** TJ-SP recusou pedido de nulidade baseado em "análise realizada pelo próprio ChatGPT"; TJ-PR recusou correção pela ferramenta "Glau"; STJ Logos não pegou o comando oculto. Leitura possível, mais estreita: a detecção por IA aparece onde há volume (recibos, candidatos), e a conferência com a fonte, onde há documento a provar. Testar antes de escrever (regra 1.5).
+
+### Correções e cautelas
+- **O "erro do ChatGPT" de Diadema era humano.** O "20206" está no pedido digitado pela trabalhadora ("SANTO ANDRÉ, 05/02/20206"), não numa saída do ChatGPT. O título da Exame ("Erro no ChatGPT entrega grávida...") está errado. A Migalhas diz que a juíza considerou lícito o "acesso à conta pessoal"; a sentença valida o acesso ao computador e registra que a conta "ficou aberta".
+- **Emburse:** "four in ten" nos EUA é a soma de 19% (fabricar compra), 15% (aumentar valor) e 6% (repor recibo perdido). **Somar categorias só dá a fatia se forem excludentes (regra 2.3); conferir se a pergunta era de resposta única.** O total geral de 34% é do blog. Os 40% com ferramenta paga pela empresa têm como base quem usou IA. A Emburse vende gestão de despesas "AI-powered", mas o produto de detecção de recibo falso não consta. Comunicado do Reino Unido na Business Wire; o dos EUA, no site da empresa.
+- **AppZen (Accounting Today, Chris Gaetano, 23/6):** "This does not mean AI-guided expense fraud grew by that proportion but, rather, when a receipt is identified as fraudulent, it is now almost always AI-generated." Média de cerca de US$ 100 e mediana de US$ 32 por recibo de IA. A série trimestral tem uma data impossível ("Q4 2026" num texto de junho) e contradição com a participação dos modelos. Usar só o dado de maio, atribuído, com a ressalva.
+- **TST, 1ª Turma (16/4/2026):** a notícia do TST não menciona IA. Não usar como caso de IA.
+- **AgInt no AREsp 3.010.133/MG:** só em artigo de opinião da Migalhas (Gabriella Cruz, 3/11). O especial do STJ (18/10) traz um caso da 4ª Turma em segredo de justiça, relator Gambogi (convocado), multa de 5 salários mínimos, que pode ser o mesmo. Não confirmado; não usar com número.
+- **Resolução CNJ 615/2025** (IA no Judiciário), citada pelo STJ e pelo Magistrar; a ConJur cita a 332/2020.
+- **Kolmogorov Law:** Pollfish, n = 500, campo em 8/7/2026, ±4,4 pontos; 38% puseram informação de trabalho em conta pessoal. Há somas que não fecham entre as categorias (conferir antes de usar qualquer subnúmero).
+- **OpenAI:** juíza magistrada Wang (7/11/2025) e juiz Stein; 20 milhões de registros desidentificados; "users voluntarily provided their data". Data da decisão aparece como 5 e 6/1/2026 no mesmo texto.
+- **NYSBA (Priscilla Lundin, 5/5/2026):** controles recomendados (vídeo ao vivo, cruzamento de fotos e perfis, equipamento entregue só ao endereço do documento, entrevista presencial); números todos de segunda mão (Gartner via HR Dive, ONU via Fortune, Amazon via LinkedIn).
