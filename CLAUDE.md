@@ -390,6 +390,14 @@ Caso de origem: o parágrafo sobre tratamento de desvio de processo na indústri
 modelo de canal com dever e endereço, foi descartado pela autora por risco de conflito com o
 empregador. Na dúvida, o exemplo fica fora, e quem decide é a autora.
 
+
+**3.25 Processo em segredo de justiça e pessoa privada não são nomeados.**
+Caso de origem: o artigo 31 usa uma sentença trabalhista que traz o nome completo da trabalhadora no
+cabeçalho, e um processo do STJ em segredo de justiça, com partes em iniciais. A autora decidiu: não
+nomear ninguém dos casos (partes, advogados, empresa, magistrados). O texto descreve o papel ("uma
+trabalhadora", "a juíza da 4ª Vara", "o relator") e cita o número do processo quando ele é público.
+A regra 3.9 (nomear as pessoas) vale para autores de estudos, fontes e analistas, e não para quem
+está num processo.
 ---
 
 ## 4. Regras de forma
