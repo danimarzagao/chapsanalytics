@@ -28,3 +28,11 @@
 
 ## Antes de publicar
 - [ ] Beltracchi (The Art Newspaper; museus de Berlim), Ginzburg e WEF 2025 foram consultados só em trechos de busca. A nota de verificação diz isso.
+
+## v2 → v3 (13/12/2026)
+- "Uma empresa de Diadema" → "Num processo julgado em Diadema" no lide; a sede da empresa entra em "o que não consegui verificar".
+- Parzinger: "pôs a análise científica e a pesquisa de procedência em pé de igualdade" → as duas "pesam tanto quanto os pareceres estilísticos" (nota da SMB, 10/1/2012, "von ebensolcher Bedeutung", conferida pela autora). Paráfrase sem aspas; instituição nomeada (Fundação do Patrimônio Cultural Prussiano).
+- Relato do teste de pigmentos atribuído a Nicholas Eastaugh (The Art Newspaper, Julia Michalska, 1/12/2012), regra 3.23.
+- Primeiro exame em Munique (AFP/Phys.org, 14/2/2014); Rathgen examinou 7 de 14 quadros em 2010-2011 e a sentença foi em Colônia, outubro de 2011 (Simon e Röhrs, *Arts* 7(2):20, 2018). Lidos na íntegra.
+- Etiquetas falsas de galeria: mantidas, só vistas em trechos secundários; a nota diz isso.
+- Não abertos por mim: Wu et al., Duranti, notas do CFM, Resolução CNE/CP nº 1/2026 (lidos pela autora).
