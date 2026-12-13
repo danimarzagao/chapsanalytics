@@ -174,6 +174,29 @@ dever e endereço ao mesmo tempo) estava disperso nos dados. Nomear o achado, e 
 implicação por leitor (conselho, gestor, usuário, estudante, fornecedor): a decisão de
 segunda-feira e o risco de não tomá-la. Recomendação é marcada como recomendação, e não como achado.
 
+
+**1.28 A tese do lide cabe na tabela do próprio texto.**
+Caso de origem: a v1 do artigo 31 dizia que, nos casos lidos, "quem provou a fraude foi a
+conferência com a fonte", e a tabela mostrava isso em dois de cinco casos. Antes de fechar,
+conte quantas linhas da tabela sustentam a frase de abertura e escreva a frase do tamanho da
+contagem ("em dois casos", "nos casos em que sei como a prova foi feita").
+
+**1.29 Não preencha o motivo que a fonte não dá.**
+Caso de origem: escrevi que a empresa de Diadema achou a conversa "por acaso". A sentença diz
+que a empresa pediu para procurar documentos e não diz por quê. "Por acaso", "por descuido",
+"de propósito" e "sem desconfiar" são afirmações sobre intenção e exigem fonte; sem ela, a
+frase correta é "nada do que li diz se".
+
+**1.30 Quantificador sem dado é afirmação sem fonte.**
+Caso de origem: "quase ninguém faz na entrada" e "quase sempre tarde", na v1 do artigo 31,
+sem número, e contrariados pela objeção de seleção do próprio texto (fraude barrada no primeiro
+dia não vira notícia). "Quase ninguém", "quase sempre", "raramente", "a maioria" pedem dado ou
+saem.
+
+**1.31 A frase de efeito não pode contradizer o caso que a sustenta.**
+Caso de origem: "o documento falso passou a ter a mesma aparência do verdadeiro", num texto
+cujo caso central tinha dois sinais visíveis no papel ("20206" e o CNPJ errado). Releia cada
+generalização contra o caso de abertura antes de entregar.
 ---
 
 ## 2. Regras de números
@@ -398,6 +421,21 @@ nomear ninguém dos casos (partes, advogados, empresa, magistrados). O texto des
 trabalhadora", "a juíza da 4ª Vara", "o relator") e cita o número do processo quando ele é público.
 A regra 3.9 (nomear as pessoas) vale para autores de estudos, fontes e analistas, e não para quem
 está num processo.
+Na v2 do artigo 31 a autora foi além: tirou também o número do processo trabalhista e citou a
+reportagem da *Exame* só por veículo e data, porque o título revelava a gravidez da trabalhadora.
+Título de reportagem, número de processo e detalhe de saúde também identificam.
+
+**3.26 Parecer não é norma: cite o ato que obriga.**
+Caso de origem: atribuí ao Parecer CNE/CP 15/2026 a vedação de sanção fundada só em detector.
+A norma é a Resolução CNE/CP nº 1/2026 (DOU de 12/11), que homologa as diretrizes, e ela admite
+o detector como elemento auxiliar (art. 40, § 1º, IX), o que contradizia a frase em que eu dizia
+que a confiança nele como triagem não tinha norma. É a regra 3.7 para o caso brasileiro: parecer
+fundamenta, resolução obriga; leia a resolução antes de dizer o que é vedado.
+
+**3.27 Quem certificou não é quem percebeu.**
+Caso de origem: escrevi que, no comando oculto do STJ, "quem pegou foi um servidor". A decisão
+traz a certidão da secretaria, mas não diz quem notou primeiro. O documento que formaliza a prova
+diz quem provou, e nem sempre quem descobriu.
 ---
 
 ## 4. Regras de forma

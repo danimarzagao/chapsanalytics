@@ -513,3 +513,19 @@ sobre colchetes de pendência na seção 5.
 - **Número de fornecedor (2.14, 2.15, 3.22).** A autora aprofundou o 72% da Imprivata com a pesquisa da Wolters Kluwer e a sobreposição mínima de 58%, e achou deriva de citação no mesmo levantamento.
 - **Atribuição errada vinda de resumo de agente (3.23).** Frase da repórter atribuída à fonte; corrigida antes da v2 sair.
 - **Exemplo profissional descartado (3.24).** Por risco de conflito com o empregador.
+
+## Artigo 31, "Quatro minutos" (13/12/2026)
+
+A v1 era minha; a v2 é da autora, com a crítica em `docs/31_criticas-v1-para-v2.md`. Viraram
+regra: 1.28 a 1.31, 3.26, 3.27 e a extensão da 3.25.
+
+- **Tese maior que a tabela (1.28):** a conferência com a fonte provou em dois de cinco casos.
+- **Motivo inventado (1.29):** "por acaso" não está em nenhuma fonte.
+- **Quantificador sem dado (1.30):** "quase ninguém", "quase sempre".
+- **Contradição com o caso de abertura (1.31):** "mesma aparência do verdadeiro".
+- **Parecer citado como norma (3.26):** a vedação está na Resolução CNE/CP nº 1/2026, que também admite o detector como auxiliar.
+- **Quem percebeu (3.27):** a certidão do STJ não diz quem notou o comando oculto.
+- **Extrapolação do próprio artigo (3.8):** "nenhuma regra dá um canal" valia para as seis regras de "O ouvido de fora".
+- **Resíduos de corte:** "contratação remota" na objeção, sem aparecer no texto; "lido para o artigo 30" na nota.
+- **Privacidade (3.25):** número do processo retirado; título da *Exame* retirado porque revelava a gravidez.
+- **O que a autora acrescentou:** Valla e Mabillon (diplomática), o perito em pinturas (Beltracchi, Ginzburg e Morelli, *F for Fake*), o preprint de Wu e colegas (50,1%), Duranti (2009), o Atesta CFM suspenso, o limite da LGPD, a "habilidade que fica" e a objeção sobre onde o iniciante forma o olho.
