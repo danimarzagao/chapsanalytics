@@ -1,12 +1,12 @@
 # Quatro minutos
 
-*Uma empresa de Diadema levou um mês e um acaso para descobrir que uma declaração médica tinha sido alterada com IA, e quatro minutos para provar. A juíza escreveu que a conversa com o ChatGPT era dispensável. Nos casos que li, quem provou a fraude feita com IA foi a conferência com a fonte, que já existia antes da IA e que quase ninguém faz na entrada*
+*Num processo julgado em Diadema, uma empresa levou um mês e um acaso para descobrir que uma declaração médica tinha sido alterada com IA, e quatro minutos para provar. A juíza escreveu que a conversa com o ChatGPT era dispensável. Nos casos que li, quem provou a fraude feita com IA foi a conferência com a fonte, que já existia antes da IA e que quase ninguém faz na entrada*
 
 ---
 
 Em 2 de março de 2026, uma trabalhadora mandou à empresa, por WhatsApp, uma declaração de comparecimento a uma consulta de ginecologia no dia 5 de fevereiro, das 9h às 11h. No dia seguinte mandou de novo, pelo Teams, e o dia foi abonado. Na sentença, a juíza da 4ª Vara do Trabalho de Diadema registra que a empresa "a aceitou de boa-fé e abonou o dia: nada indicava, naquele momento, que se tratava de documento falso".
 
-O papel tinha dois sinais, e ninguém na empresa viu nenhum dos dois. O ano estava grafado "20206", e o carimbo trazia um CNPJ que começava em 59, quando o da clínica começa em 58.
+O papel tinha dois sinais, e o dia foi abonado mesmo assim. O ano estava grafado "20206", e o carimbo trazia um CNPJ que começava em 59, quando o da clínica começa em 58.
 
 Em 30 e 31 de março, com autorização da própria trabalhadora ("Claro", "Liga o note e olha lá"), a empresa abriu o computador corporativo que ela usava e encontrou a conta pessoal dela no ChatGPT aberta no navegador. Lá estava o pedido: "Chat consegue alterar essa imagem e colocar no período das 09:00 às 11:00, para realizar o procedimento de CONSULTA COM GINECOLOGIA E OBSTETRICIA. SANTO ANDRÉ, 05/02/20206". O "20206" era dela, digitado no pedido, e não da máquina. A *Exame* titulou a reportagem como "Erro no ChatGPT entrega grávida que forjou declaração médica". O erro foi humano.
 
@@ -40,7 +40,7 @@ São números de fornecedor e servem para mostrar que o fenômeno existe, e não
 
 ## Por que a conferência fica para depois
 
-A conferência não é nova nem cara: a empresa de Diadema levou quatro minutos, e o gabinete do TST consultou dois sistemas internos. O que muda com a IA é o outro lado: falsificar ficou barato e rápido, e o documento falso passou a ter a mesma aparência do verdadeiro. A declaração verdadeira de 9 de fevereiro também não tinha assinatura do médico, como registra a sentença, e por isso a falta de assinatura na falsa não dizia nada.
+A conferência não é nova nem cara: a empresa do caso de Diadema levou quatro minutos, e o gabinete do TST consultou dois sistemas internos. O que muda com a IA é o outro lado: falsificar ficou barato e rápido, e o documento falso passou a ter a mesma aparência do verdadeiro. A declaração verdadeira de 9 de fevereiro também não tinha assinatura do médico, como registra a sentença, e por isso a falta de assinatura na falsa não dizia nada.
 
 No capítulo 9 de *O Trabalho que Vem* escrevi que a IA acrescentou à tensão entre eficiência e capacidade "uma assimetria de velocidade e de visibilidade": os ganhos imediatos são "visíveis, mensuráveis e rápidos", e os custos de longo prazo não aparecem nos painéis. Leio a fraude com IA como um caso pequeno dessa assimetria. Receber o documento e abonar o dia é rápido e cabe no fluxo. Conferir na fonte é lento e só acontece quando alguém desconfia. Em Diadema, a desconfiança veio de um acaso.
 
@@ -82,7 +82,7 @@ A IA tornou barato fazer um documento parecer verdadeiro. Não tornou mais caro 
 
 **O que não li.** O voto do agravo interno no AREsp 3.010.133, porque o processo corre em segredo de justiça. O relatório completo da AppZen e o questionário da Emburse.
 
-**O que não consegui verificar.** Por que a empresa de Diadema procurou documentos no computador em 30 de março: a sentença não diz. Como a Quarta Turma do STJ identificou os precedentes inexistentes. A taxa de acerto dos sistemas de detecção de recibos e de candidatos falsos.
+**O que não consegui verificar.** Por que a empresa do caso de Diadema procurou documentos no computador em 30 de março: a sentença não diz. Como a Quarta Turma do STJ identificou os precedentes inexistentes. A taxa de acerto dos sistemas de detecção de recibos e de candidatos falsos.
 
 **Sobre as pessoas.** Não nomeio as partes, os advogados, a empresa nem os magistrados dos processos citados. Um dos processos corre em segredo de justiça, e o outro envolve uma pessoa privada.
 
