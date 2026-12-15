@@ -529,3 +529,7 @@ regra: 1.28 a 1.31, 3.26, 3.27 e a extensão da 3.25.
 - **Resíduos de corte:** "contratação remota" na objeção, sem aparecer no texto; "lido para o artigo 30" na nota.
 - **Privacidade (3.25):** número do processo retirado; título da *Exame* retirado porque revelava a gravidez.
 - **O que a autora acrescentou:** Valla e Mabillon (diplomática), o perito em pinturas (Beltracchi, Ginzburg e Morelli, *F for Fake*), o preprint de Wu e colegas (50,1%), Duranti (2009), o Atesta CFM suspenso, o limite da LGPD, a "habilidade que fica" e a objeção sobre onde o iniciante forma o olho.
+
+### Art. 31, da v3 minha para a final da autora (13/12/2026)
+- O parágrafo de Beltracchi que eu reescrevi tinha a cadeia pericial inteira no corpo (Eastaugh, Campendonk, Munique, Rathgen, Colônia, Parzinger). A autora deixou no corpo só o que serve ao argumento (o falsário que conhecia o método, e as três leituras com o mesmo peso) e mandou os particulares para a nota de verificação. Correção de fonte não precisa ocupar o corpo: a atribuição fica no corpo, o detalhe que a sustenta vai para a nota.
+- O bloco "O que mudou desde a segunda versão" saiu do texto publicável e ficou no arquivo de críticas. As versões anteriores não foram publicadas, então o leitor não tem a segunda versão como referência.
