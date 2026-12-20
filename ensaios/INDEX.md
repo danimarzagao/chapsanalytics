@@ -46,6 +46,7 @@ disponível da data de publicação, e não a data de publicação em si.
 | 29 | Antes do corte, o ensaio | 29/11/2026 | `ensaios/29_antes-do-corte-o-ensaio_final.md` (versão publicada; segunda rodada feita; `_substack.md` é o rascunho anterior) · `docs/29_antes-do-corte-o-ensaio_verificacao.md` · `docs/pauta-29-antes-do-corte-o-ensaio.md` |
 | 30 | O ouvido de fora | versão final de 6/12/2026 (publicação a confirmar) | `ensaios/30_o-ouvido-de-fora_final.md` (v4 da autora) · `ensaios/30_onde-a-regra-nao-chega_v3.md` e `_v2.md` (anteriores) · `docs/pauta-30-onde-a-regra-nao-chega.md` · `docs/30_criticas-v2-para-v3.md` · `docs/30_criticas-v3-para-v4.md` |
 | 31 | Quatro minutos | 13/12/2026 | `ensaios/31_quatro-minutos_final.md` (v3 da autora, versão publicada; segunda rodada feita) · `ensaios/31_quatro-minutos_v3.md`, `_v2.md` e `_substack.md` (anteriores) · `docs/pauta-31-fraude-com-ia.md` · `docs/31_criticas-v1-para-v2.md` · `docs/varredura-31-6a13dez.md` |
+| 32 | Quem pode desligar | 20/12/2026 | `ensaios/32_quem-pode-desligar_final.md` (v4 da autora, versão final; segunda rodada feita) · `ensaios/32_quem-pode-desligar_v2.md` e `_v1.md` (anteriores) · `docs/pauta-32-o-alarme-e-a-assinatura.md` · `docs/32_segunda-rodada.md` · `docs/32_criticas-v2-para-final.md` · `docs/varredura-32-13a20dez.md` |
 
 Sem numeração explícita nos arquivos até o artigo 11. A numeração de 11 a 20 vem do nome
 dos próprios documentos.

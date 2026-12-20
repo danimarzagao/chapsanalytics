@@ -533,3 +533,13 @@ regra: 1.28 a 1.31, 3.26, 3.27 e a extensão da 3.25.
 ### Art. 31, da v3 minha para a final da autora (13/12/2026)
 - O parágrafo de Beltracchi que eu reescrevi tinha a cadeia pericial inteira no corpo (Eastaugh, Campendonk, Munique, Rathgen, Colônia, Parzinger). A autora deixou no corpo só o que serve ao argumento (o falsário que conhecia o método, e as três leituras com o mesmo peso) e mandou os particulares para a nota de verificação. Correção de fonte não precisa ocupar o corpo: a atribuição fica no corpo, o detalhe que a sustenta vai para a nota.
 - O bloco "O que mudou desde a segunda versão" saiu do texto publicável e ficou no arquivo de críticas. As versões anteriores não foram publicadas, então o leitor não tem a segunda versão como referência.
+
+### Art. 32, da v2 minha para a final da autora (20/12/2026)
+- **Contagem.** "Três respostas", "quatro respostas" e uma tabela de cinco linhas no mesmo texto. Virou a regra 1.32. A versão final ainda diz "quatro respostas" e, no mesmo parágrafo, "a quinta"; ficou registrado como pendência para a autora.
+- **Cláusula lida pela carta.** A contagem elemento a elemento estava certa no método e errada na fonte: o contrato não foi lido, só a carta da Kaiser que o cita. Regra 1.33.
+- **Estudo observacional.** Os 15,8% e 20,4% do AAM são brutos; o ajustado é 0,84. A autora conferiu no PMC. Regra 2.16.
+- **Ressalva da Bloom.** Minha paráfrase da ressalva de base era mais forte que a da fonte. Regra 3.28.
+- **Livro.** "Custo de erro" na 2ª edição, contra "custo do pior caso" no artigo 30. Regra 3.29; harmonizar o 30 quando for revisado.
+- **Forma.** Meta-frases de organização e negrito de frase inteira nas objeções saíram; recomendações de cinco para três públicos; a cautela de abertura virou duas frases, e o resto foi para as objeções sem perder conteúdo.
+- **O que a autora acrescentou:** a peça de teatro (complacência por sucesso, como hipótese), a cena de intimidade como modelo de direito de parar restrito a uma classe de ação irreversível, com papel nomeado e ensaio prévio. Analogia vinda de experiência própria, marcada como relato não verificado na nota, como no artigo 30.
+- **Não aplicado pela autora:** ISA-18.2/IEC 62682 (shelving de alarmes) ficou fora por não ter lido a norma.

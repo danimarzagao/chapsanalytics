@@ -197,6 +197,17 @@ saem.
 Caso de origem: "o documento falso passou a ter a mesma aparência do verdadeiro", num texto
 cujo caso central tinha dois sinais visíveis no papel ("20206" e o CNPJ errado). Releia cada
 generalização contra o caso de abertura antes de entregar.
+
+**1.32 O numeral que anuncia uma lista confere com a lista.**
+Caso de origem: a v2 do artigo 32 dizia "três respostas" no corpo, "quatro respostas" no título da
+seção e tinha cinco linhas na tabela. Antes de entregar, conte os itens de toda frase do tipo "há
+três", "quatro respostas", "duas tensões", e releia de novo depois de cada corte, porque a contagem
+quebra quando a tabela vira prosa.
+
+**1.33 Conclusão sobre um documento lido pela descrição da outra parte vai marcada como tal.**
+Caso de origem: a contagem do que a cláusula da Kaiser cobre e do que deixa de fora foi feita sobre
+a carta da empresa, que cita a cláusula, e não sobre o contrato. A versão final diz "Pelo que a
+carta descreve". É a regra 1.4 aplicada ao texto normativo citado por parte interessada.
 ---
 
 ## 2. Regras de números
@@ -277,6 +288,11 @@ Caso de origem: Imprivata (n = 250, vende controle de identidade) e Wolters Kluw
 apoio clínico). Duas pesquisas em andares diferentes (diretoria e plantão) ficam lado a lado, sem
 somar nem comparar tamanhos, com patrocinador, executor, amostra e o que não foi divulgado
 (redação das perguntas, datas de campo, margem de erro).
+
+**2.16 Número bruto de estudo observacional vem com o desenho e a estimativa ajustada.**
+Caso de origem: escrevi 15,8% contra 20,4% de mortalidade do Advance Alert Monitor como se fosse
+efeito do programa. São números brutos de um estudo observacional com implantação escalonada; o
+risco relativo ajustado é 0,84 (Escobar et al., *NEJM*, 2020). Diga o desenho e dê o ajustado.
 
 ---
 
@@ -436,6 +452,16 @@ fundamenta, resolução obriga; leia a resolução antes de dizer o que é vedad
 Caso de origem: escrevi que, no comando oculto do STJ, "quem pegou foi um servidor". A decisão
 traz a certidão da secretaria, mas não diz quem notou primeiro. O documento que formaliza a prova
 diz quem provou, e nem sempre quem descobriu.
+
+**3.28 A paráfrase da ressalva de uma fonte não pode ser mais forte que a ressalva.**
+Caso de origem: o relatório da Bloom diz que a base "leans toward organizations that chose to deploy
+us", e eu parafraseei como "enviesada para quem já se preocupa com o tema". A fonte fala de quem
+comprou o produto, e não de quem se preocupa. Quando a ressalva é curta, cite-a.
+
+**3.29 O termo do livro é o do livro.**
+Caso de origem: o artigo 30 chamou o quarto parâmetro do capítulo 4 de "custo do pior caso
+provável", e a segunda edição diz "custo de erro". Ao usar um conceito do livro, confira o nome na
+edição vigente, e não no artigo anterior que o usou (regras 3.8 e 3.19).
 ---
 
 ## 4. Regras de forma
@@ -487,6 +513,12 @@ frases curtíssimas cai. Desvio alto com muitas frases curtas é fabricação.
 **Meta-frases em português.** O skill veta "it's worth noting" na lista negra em inglês. A
 família portuguesa "vale contar", "vale insistir", "vale registrar", "vale ler devagar", "e
 isso vale dizer" é tique frequente e tem teto zero.
+Entram na mesma família as frases que organizam o texto em vez de dizer algo: "Antes de
+seguir", "Já disse acima e repito", "Contados os elementos", "Aqui está a tensão que eu não
+resolvo" (art. 32). Teto zero.
+
+**Rótulo de objeção é nominal e curto.** "Interesse do fornecedor", "Par não comparável", e não
+uma frase inteira em negrito com a tese da objeção (art. 32, versão final da autora).
 
 **Referência fantasma.** Toda entrada das referências aparece em algum lugar do texto, e
 toda citação do texto aparece nas referências. Não está no skill e custa credibilidade
