@@ -62,3 +62,31 @@ Par não comparável (1.1); fornecedor com base enviesada (2.15); parte interess
 3. Achado forte: a regra da saúde excluiu explicitamente os alertas de sistemas de informação. A lição dos alarmes não alcançou o software, e é no software que está o agente.
 4. Tensão a nomear: o modo automático tira o humano da aprovação, mas a ação continua com o nome dele ("the user's name but not always the user's hand"). Não sei se isso desfaz a zona de amortecimento ou a torna invisível.
 5. Defeater a pôr logo depois da abertura: os números de sessões sem pedido são de dois fornecedores com interesse (um vende a barreira externa, o outro o classificador).
+
+## Relatório da Bloom lido (20/12/2026)
+Arquivo: *Bloom's Atlas 2026: A Guide to the Uncharted Workspace* (capa: "Atlas 2026–2027"), PDF de página única exportado do Figma, criado em 14/12/2026. A extração de texto tem letras perdidas em alguns números; os valores abaixo foram reconstruídos pelo contexto e conferem com a cobertura.
+
+**Divergências com o comunicado e a cobertura (regra 3.22):**
+- Base: o relatório diz **mais de 100.000 endpoints** ("more than 100,000 enterprise endpoints protected by Bloom, across a range of sectors and measured throughout 2026"), mais de 1 milhão de sessões de agente e mais de 50 milhões de ações. O comunicado pago e a SiliconANGLE/Help Net dizem "more than 10,000". Usar o do relatório e registrar a deriva.
+- Recomendações: o relatório tem **seis** práticas (checklist 01/06 a 06/06); o comunicado e a cobertura falam em sete.
+- Pedidos por tarefa: "a single task can raise a hundred permission requests" (relatório); "hundreds" (comunicado).
+
+**Método, nas palavras da Bloom:** dados anonimizados de clientes, ambiente da própria Bloom excluído; "it leans toward organizations that chose to deploy us, but its breadth across sectors and roles [...] makes it a reasonably representative view". A afirmação de representatividade é da Bloom.
+
+**Definição de "permission prompts switched off":** o relatório não define. Não menciona modo automático, "yolo" nem regras de "não perguntar de novo". O comunicado, e não o relatório, diz que o modo automático conta como instalação sem aprovação. Não dá para saber se o 1 em 5 inclui o modo automático.
+
+**Números confirmados:** 94% dos endpoints com ao menos um agente; mais da metade dos comandos de shell vindos de agente; 1 sessão em 5 com pedidos desligados, "nearly one in three among non-technical staff" (sem número exato e sem critério de separação); 1 em 14 endpoints com agente em que um agente apagou diretório, derrubou banco ou deu force-push "with nobody approving it"; 6,8% das sessões sem supervisão passaram por produção, controle de código ou nuvem; 10% dos endpoints com agente: agente com acesso a segredos rodou com permissões contornadas; 14% dos endpoints alcançaram Kubernetes ou nuvem de produção, quase metade com pedidos desligados; 1 instalação de pacote em 6 com aprovações desligadas; em 1 de cada 10 sessões que tocaram dados de produção, número de documento ou de cartão foi parar num prompt, arquivo local ou commit.
+
+**O "1 em 14" não é ligado ao pedido desligado.** O texto diz "with nobody approving it", na mesma frase que o 1 em 5, sem cruzar os dois. A tese não pode dizer que as ações destrutivas aconteceram com o pedido desligado.
+
+**Citações para o texto (relatório, não cobertura):**
+- "every action now carries the user's name but not always the user's hand" (cap. 01, "The rise of AI").
+- O pedido desligado é "an understandable choice when a single task can mean hundreds of approvals, but one that removes the last moment at which a person could have said no" (sumário do cap. 01; no guia de campo a mesma ideia vem com "a hundred").
+- "the one control built to act before a command ran was the first to go when the work needed to move faster" (guia de campo, "Unsupervised AI").
+- A mudança na nuvem "surfaces in a security review with the user's name on it".
+- Prática 04: "Keep the session going; blocked users move to unsanctioned tools." Prática 03: barreiras "outside the agent so they hold with permission prompts off".
+- Fecho: as equipes de segurança veem duas opções, liberar tudo ou travar "and watch productivity stall, until people route around the controls anyway".
+
+**O que o relatório não diz:** quem responde pelo dano nas empresas monitoradas. A hipótese de quem arca com o erro continua pergunta.
+
+**Efeito na tese:** a Bloom confirma o mecanismo da fadiga e a zona de amortecimento ("user's name", "surfaces with the user's name on it"). E diz, como a Joint Commission em 2013, que bloquear empurra o usuário para fora do controle: a prática 04 é o equivalente do alarme desligado.
