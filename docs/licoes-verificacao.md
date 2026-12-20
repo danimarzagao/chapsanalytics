@@ -535,7 +535,7 @@ regra: 1.28 a 1.31, 3.26, 3.27 e a extensão da 3.25.
 - O bloco "O que mudou desde a segunda versão" saiu do texto publicável e ficou no arquivo de críticas. As versões anteriores não foram publicadas, então o leitor não tem a segunda versão como referência.
 
 ### Art. 32, da v2 minha para a final da autora (20/12/2026)
-- **Contagem.** "Três respostas", "quatro respostas" e uma tabela de cinco linhas no mesmo texto. Virou a regra 1.32. A versão final ainda diz "quatro respostas" e, no mesmo parágrafo, "a quinta"; ficou registrado como pendência para a autora.
+- **Contagem.** "Três respostas", "quatro respostas" e uma tabela de cinco linhas no mesmo texto. Virou a regra 1.32. A versão final ainda dizia "quatro respostas" e, no mesmo parágrafo, "a quinta"; corrigido com autorização da autora, junto com "o erro recaindo sobre quem estava na sessão ou no plantão", que nenhuma fonte sustentava (regra 1.29), e com o "pelo que a carta descreve" que faltava nas recomendações (regra 1.33).
 - **Cláusula lida pela carta.** A contagem elemento a elemento estava certa no método e errada na fonte: o contrato não foi lido, só a carta da Kaiser que o cita. Regra 1.33.
 - **Estudo observacional.** Os 15,8% e 20,4% do AAM são brutos; o ajustado é 0,84. A autora conferiu no PMC. Regra 2.16.
 - **Ressalva da Bloom.** Minha paráfrase da ressalva de base era mais forte que a da fonte. Regra 3.28.
