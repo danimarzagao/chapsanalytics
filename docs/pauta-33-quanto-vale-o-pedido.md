@@ -92,3 +92,18 @@ Lido: Autor et al., NBER 35720, versão de 7/10/2026 (texto e tabelas; sem mater
 13. Registro do experimento, AEARCTR-0015823. https://www.socialscienceregistry.org/trials/15823
 
 **Não achado:** entrevista de Goishi, quem recebe os pedidos, número de iniciantes na Rozetta, análise trabalhista japonesa. Idade média de 43 anos e 5,1 anos de casa valem só para a controladora, com 13 pessoas (fonte secundária): não usar como perfil do grupo.
+
+## Leitura das fontes adicionais (Arquivo 9, 27/12)
+
+Recebidas as 13. A lista acima dizia "nenhuma lida"; agora:
+
+- **Aviso da MetaReal nos resultados em inglês (quatro documentos de 2026):** "no manual modification has been made to the translated contents".
+- **Blog Tsuruichi (25/12):** o mesmo resultado diz em japonês que dois prejuízos diminuíram e, em inglês, só um. Conferido no inglês e na apresentação japonesa do mesmo dia; o resultado em japonês não foi lido. O subtítulo dele já é a pergunta sobre formar quem percebe o erro da IA: crédito no corpo e na nota.
+- **Rozetta (9/12):** 174 de 1.545 com erro claro; 150 atribuídos a gente, por estimativa. Vende tradução "sem conferência humana" desde outubro e reservou a conferência às pessoas em dezembro.
+- **Reorganização de 1/7/2026:** mais de 150 pessoas para cerca de 40, com terceirizados; os demais treinados como engenheiros de implantação; contabilidade e base de serviços fora.
+- **Bainbridge, p. 776:** frase conferida. Também sugere controle manual curto em cada turno.
+- **OpenAI, 22/12:** trabalho fora do escopo exige emenda aprovada. Existe leitor na porta da frente; o caso passou por outra.
+- **OpenAI, 18/12:** 43% de "não sei" no total, mas 9% nas decisões mais importantes, com 51% de acerto entre as respondidas. Não usado na v2.
+- **NIST CM-5(4):** as duas pessoas precisam ter competência para julgar a mudança.
+- **Pedersen:** lido só no resumo da UCSF (13 médicos, 5.013 exames). **Budzyń:** resumo e trechos.
+- **coki (Yuichi Matsumoto, 22/12):** traz também um histórico contábil da empresa (multa de 2022). Fora do texto: fonte secundária única, e não serve ao argumento.
