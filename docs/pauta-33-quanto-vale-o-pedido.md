@@ -66,4 +66,6 @@ Lido: Autor et al., NBER 35720, versão de 7/10/2026 (texto e tabelas; sem mater
 
 **Achado que passou a sustentar o texto:** a pergunta do formulário. O pedido exige a razão pela qual a IA não pode fazer, e "preciso aprender" não responde a ela. No monitor, a pergunta era se o modelo desobedecia, e não se a pessoa podia pedir.
 
-**Pendentes:** decisão da autora sobre conflito (Rozetta atende farmacêuticas; o texto não menciona); estudo da OpenAI de 18/12, não lido e não usado.
+**Conflito (regra 3.24):** a autora decidiu em 27/12 que não há conflito em escrever sobre a MetaReal e a Rozetta. O texto segue sem mencionar os clientes farmacêuticos, que não servem ao argumento.
+
+**Pendente:** estudo da OpenAI de 18/12, não lido e não usado.
