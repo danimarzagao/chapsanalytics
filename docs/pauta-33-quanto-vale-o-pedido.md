@@ -52,3 +52,18 @@ Lidos por inteiro: comunicado da MetaReal na bolsa (japonês, 3 p.), página da 
 
 ### Tese corrigida
 Nos dois casos o pedido fica registrado e ninguém aparece do outro lado. Na MetaReal, o texto não nomeia quem lê a justificativa; na OpenAI, o monitor leu e considerou o pedido suficiente. A pergunta do artigo 32 (quem pode desligar) ganha a segunda metade: **quem lê o pedido**.
+
+## Leitura do experimento dos advogados (27/12, PDFs da autora)
+
+Lido: Autor et al., NBER 35720, versão de 7/10/2026 (texto e tabelas; sem material suplementar); VoxEU; Patently-O (só a parte aberta).
+
+- **Desenho:** 133 sorteados (90 com IA, 43 sem), 11 escritórios, maio/2025 a fev/2026; 91 fizeram a correção sem IA. Júnior: menos de 7 anos.
+- **Correção sem IA:** geral +0,32 DP (p = 0,04); experientes +0,45 (p = 0,02); juniores −0,03 (p = 0,89). Juniores não pioraram na média: dispersaram (pior quinto +22 p.p., p = 0,04; quarto quinto −42, p = 0,01; segundo quinto +19, p = 0,20).
+- **Amostra de juniores nessa tarefa: 24 (7 controle, 17 tratados)**, soma da tabela A3. A turma 3, com 2 seniores em 10, ficou fora dela.
+- **Os escritórios recusaram a medida de habilidade na linha de base** (nota 3 e seção 6).
+- **Interesse:** o Google conduziu, pagou, forneceu a ferramenta e é cliente dos escritórios; seis dos sete autores são de lá.
+- **Limite para o artigo:** ninguém foi proibido de redigir à mão; o experimento não testa a regra da MetaReal. O ganho dos experientes favorece a empresa e está no corpo.
+
+**Achado que passou a sustentar o texto:** a pergunta do formulário. O pedido exige a razão pela qual a IA não pode fazer, e "preciso aprender" não responde a ela. No monitor, a pergunta era se o modelo desobedecia, e não se a pessoa podia pedir.
+
+**Pendentes:** decisão da autora sobre conflito (Rozetta atende farmacêuticas; o texto não menciona); estudo da OpenAI de 18/12, não lido e não usado.
