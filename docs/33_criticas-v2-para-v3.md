@@ -66,3 +66,9 @@ O corpo tem cerca de 2.050 palavras e dois assuntos: quem lê o pedido e como se
 - **Fecho:** manter. A última pergunta é o melhor final das duas versões.
 
 Ritmo atual: desvio de 10,1 e 15,6% de frases curtas. Os cortes mudam os dois; medir só depois.
+
+## Decisões da autora (27/12/2026)
+
+1. Distinção entre ordem e licença explícita, com a implicação para a decisão do monitor.
+2. Texto exato e deliberadamente claro sobre o que é responsabilidade da pessoa e o que é da empresa.
+3. Recortes multidisciplinares mantidos (aviação, medicina, psicologia, canto). Os cortes da FAA e da colonoscopia propostos acima foram recusados.
