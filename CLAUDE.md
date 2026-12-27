@@ -208,6 +208,23 @@ quebra quando a tabela vira prosa.
 Caso de origem: a contagem do que a cláusula da Kaiser cobre e do que deixa de fora foi feita sobre
 a carta da empresa, que cita a cláusula, e não sobre o contrato. A versão final diz "Pelo que a
 carta descreve". É a regra 1.4 aplicada ao texto normativo citado por parte interessada.
+
+**1.34 Quando uma palavra une dois casos, prove que ela nomeia o mesmo ato.**
+Caso de origem: a v2 do artigo 33 dizia que "os dois sistemas recebem o pedido". Na MetaReal, era
+solicitação de licença à empresa; na OpenAI, ordem do funcionário à máquina. A diferença, nomeada,
+virou a tese do artigo. Sem ela, a aproximação era trocadilho.
+
+**1.35 Silêncio do documento não é ausência no mundo.**
+Caso de origem: "faltou a pessoa que podia dizer não" e "um pedido que ninguém pode recusar", sobre
+um comunicado que só não informa quem aprova. As formas corretas: "a empresa não diz se existe",
+"ninguém tem o encargo de recusar". Vale o mesmo para objeto não visto, como "o formulário não tem
+campo".
+
+**1.36 Diante de uma omissão, procure o documento anterior do mesmo autor.**
+Caso de origem: a autora achou a ordem de 2021 da mesma empresa, que exigia aprovação do
+representante. O contraste com 2026 pesa mais do que o silêncio sozinho, e o comunicado já citava a
+ordem antiga.
+
 ---
 
 ## 2. Regras de números
@@ -293,6 +310,12 @@ somar nem comparar tamanhos, com patrocinador, executor, amostra e o que não fo
 Caso de origem: escrevi 15,8% contra 20,4% de mortalidade do Advance Alert Monitor como se fosse
 efeito do programa. São números brutos de um estudo observacional com implantação escalonada; o
 risco relativo ajustado é 0,84 (Escobar et al., *NEJM*, 2020). Diga o desenho e dê o ajustado.
+
+**2.17 Mudança de distribuição se conta por inteiro.**
+Caso de origem: o corpo da v3 do artigo 33 dizia que o quinto mais baixo dos novatos subiu 22 pontos
+e deixava na nota que o seguinte caiu 42 e que as notas boas subiram 19 (p = 0,20). O recorte
+sugeria piora; o conjunto mostra separação. Ou entram todas as faixas, ou nenhuma. Em teste de
+robustez, citar a faixa inteira dos resultados, e não um só caso.
 
 ---
 
@@ -462,6 +485,12 @@ comprou o produto, e não de quem se preocupa. Quando a ressalva é curta, cite-
 Caso de origem: o artigo 30 chamou o quarto parâmetro do capítulo 4 de "custo do pior caso
 provável", e a segunda edição diz "custo de erro". Ao usar um conceito do livro, confira o nome na
 edição vigente, e não no artigo anterior que o usou (regras 3.8 e 3.19).
+
+**3.30 A nota só declara leitura que aconteceu, e no grau em que aconteceu.**
+Caso de origem: "os dois estudos que li", vistos em resumo, e Austin declarado como fonte primária
+lida antes da conferência. Os graus são: inteiro, passagens, trechos, resumo, cobertura de terceiros.
+Corpo e nota dizem o mesmo grau.
+
 ---
 
 ## 4. Regras de forma

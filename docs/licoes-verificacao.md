@@ -543,3 +543,18 @@ regra: 1.28 a 1.31, 3.26, 3.27 e a extensão da 3.25.
 - **Forma.** Meta-frases de organização e negrito de frase inteira nas objeções saíram; recomendações de cinco para três públicos; a cautela de abertura virou duas frases, e o resto foi para as objeções sem perder conteúdo.
 - **O que a autora acrescentou:** a peça de teatro (complacência por sucesso, como hipótese), a cena de intimidade como modelo de direito de parar restrito a uma classe de ação irreversível, com papel nomeado e ensaio prévio. Analogia vinda de experiência própria, marcada como relato não verificado na nota, como no artigo 30.
 - **Não aplicado pela autora:** ISA-18.2/IEC 62682 (shelving de alarmes) ficou fora por não ter lido a norma.
+
+## Artigo 33, "Quem lê o pedido" (27/12/2026)
+
+As v1 a v3 são minhas; a v4 é da autora; a final é a v5 com novo fecho do lide. Viraram regra: 1.34 a 1.36, 2.17 e 3.30.
+
+- **Palavra com dois sentidos (1.34):** pedido como licença e pedido como ordem.
+- **Fato mais forte fora do corpo (3.14):** o funcionário instruiu o modelo a nunca abrir os *safety cases*. Só entrou na v3.
+- **Silêncio lido como ausência (1.35):** aparecia na v4 e na minha v2 ("o formulário não tem campo").
+- **Recorte de distribuição (2.17):** erro meu, corrigido pela autora na v4.
+- **Correção que criou erro (1.12):** a minha crítica da v1 propôs "quase ao pé da letra" para o teste dos advogados, e a frase exagerava. Eles avaliaram e corrigiram; a MetaReal deixou só a avaliação.
+- **Omissão não avisada:** a crítica da v1 mandava incluir as conversas da IA com os funcionários, e a v2 saiu sem elas e sem aviso. Ao aplicar uma crítica, conferir item por item e dizer o que ficou de fora.
+- **Hipótese já publicada (3.18):** o "estoque" de habilidade é de Bainbridge (1983).
+- **O que a autora acrescentou:** a ordem de 2021 e o contraste com 2026 (1.36), o aprovador inventado por parte da imprensa, Austin e o navio, o "diagnose-without-execute" do VoxEU, a pesquisa da OpenAI de 18/12 e a cena pessoal que abre "O olho".
+- **Decisão da autora:** manter os recortes multidisciplinares, que eu propunha cortar.
+- **Forma:** corpo de cerca de 2.800 palavras, ritmo abaixo do alvo (desvio de 8,6), aceito pela autora.
