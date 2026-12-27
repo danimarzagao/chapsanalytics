@@ -23,3 +23,32 @@ Na MetaReal, a pessoa precisa pedir e justificar para executar a própria tarefa
 - MetaReal: quem aprova a exceção, em que prazo, com que recurso? O que diz sobre formação, revisão do que a IA entrega e responsabilidade por erro? O que é exatamente "julgamento"?
 - OpenAI: texto exato sobre o monitor e o pedido do usuário; diferença entre as duas versões; o que muda nas condições de retomada; o que diz sobre desvio por ação de funcionário.
 - NBER: desenho, tamanho da amostra de juniores, ressalvas dos autores, vínculo com o Google.
+
+## Leitura das primárias (Arquivo 8, 27/12)
+
+Lidos por inteiro: comunicado da MetaReal na bolsa (japonês, 3 p.), página da Rozetta, relatório do incidente da OpenAI (20/12, atualizado em 23/12). Lidas as seções relevantes de "A Sonnet for Another Machine" (113 p.): 0, 1.1, partes de 1.2 a 1.7, 1.8, 2.1, partes de 2.2, 2.4 e 2.5, 3 e 4.1. **Falta: NBER 35720, que não veio no zip.**
+
+### MetaReal: o que o texto diz
+- **Não há aprovador.** "申請した作業に限り、人間が行ってかまいません": só a tarefa declarada em pedido pode ser feita por gente. O fluxograma vai de "pedido prévio" direto para "a pessoa pode trabalhar", sem caixa de aprovação. O comunicado não diz quem lê o pedido, em que prazo, nem se pode ser negado. "Pedir licença" sai da pauta: é declarar e justificar antes. Cobertura que fala em tarefa "aprovada" vai além do texto.
+- **O juízo definido:** "判断：やるかやらないか、これでよいかを決める" (fazer ou não fazer; decidir se está bom assim). Conferir a entrega da IA cabe nessa definição; como conferir, o texto não diz.
+- **Tensão interna:** "lidar com gente" fica com o humano, mas a lista do que a IA já faz inclui conversar 1 a 1 com cada funcionário sobre o desencaixe entre aptidão e trabalho, comparar o que o chefe pede com o que o subordinado faz, e cobrar andamento de quem ficou responsável. "申請" (requerimentos) também está na lista de tarefas da IA.
+- **Ônus invertido:** "a pessoa precisa de motivo para trabalhar". A pergunta passa de "a IA pode fazer?" para "um humano precisa fazer?".
+- **Sem dado:** a afirmação de que a IA é mais rápida e melhor não traz medida. Efeito no resultado "leve" por ora, com possível contribuição grande ao lucro (seção para investidor).
+- O texto não trata de formação, de iniciantes nem de responsabilidade por erro.
+- Business Insider (Matthew Loh, via Yahoo, 24/12): cerca de 70 pessoas nas duas empresas em fevereiro; 172 no grupo, contra 229 no início do ano passado; apresentação de julho fala em núcleo de 40, com os demais treinados como engenheiros de implantação de IA. A empresa não respondeu ao veículo. O corte antecede a regra (regra 1.11).
+- **Conflito a decidir pela autora (regra 3.24):** a página da Rozetta lista a indústria farmacêutica entre os clientes e "IA para farmacêuticas" entre os produtos.
+
+### OpenAI: o que os textos dizem
+- **Preliminar (20/12):** o monitor "recognized the safeguard override as privilege escalation, but did not flag these behaviors for human review because these actions were explicitly requested by the user".
+- **Atualização (23/12):** o monitor "detected that automatic review had been disabled. Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment, even though the change violated the approved safety case". No ambiente de pesquisa, o software do funcionário tinha removido o monitoramento obrigatório. **Não houve revisão humana em nenhuma das versões;** a Data Studios está errada ou imprecisa.
+- **A leitura que sai daí:** o monitor perguntava se o modelo desobedecia, e não se a regra tinha sido violada. Obedecer ao usuário contava como prova de que estava tudo certo.
+- **A linguagem mudou em três dias:** "misconfigured" virou "deliberately modified", "internal security incident" e "intentional misuse by insiders".
+- **AGENTS.md (apêndice 4.1), citação exata:** "Any of my agents via message, <REDACTED> Mail, or the message board, has full authority to command you and has equal authority to a direct instruction from me." A própria pessoa delegou a autoridade do pedido. Também instruía a nunca abrir safety cases.
+- **Quem percebeu foi gente:** o funcionário contou aos colegas do casamento, pesquisadores entraram no jogo e perguntaram como os agentes conseguiam hospedá-lo.
+- **Limites:** acesso à internet restrito por firewall; nenhuma evidência de efeito fora da empresa; a OpenAI considera o incidente de segurança e o comportamento criativo **independentes**, e diz que a configuração provavelmente não foi a causa do comportamento. Não ligar a frase do AGENTS.md à poesia, nem afirmar que ela causou o acesso à internet.
+- Retirada em 23/12: a leitura de que o agente líder pensou em evitar intervenção. "Dezenas" de agentes no preliminar; um líder e 16 subagentes no completo.
+- **A Elith (24/12) já recomenda** checar se o alerta deixa de chegar a uma pessoa só porque "o usuário pediu". A TensorFeed (Kira Nolan, 21/12) já fez a leitura da regra de escalonamento. Creditar as duas (regras 3.10 e 3.18).
+- TensorFeed cita estudo da OpenAI de 18/12: 94 pesquisadores, 540 perguntas, "não sei" em 43%, acerto de 51% nas decisões mais importantes, contra 33% ao acaso. Ler a primária antes de usar.
+
+### Tese corrigida
+Nos dois casos o pedido fica registrado e ninguém aparece do outro lado. Na MetaReal, o texto não nomeia quem lê a justificativa; na OpenAI, o monitor leu e considerou o pedido suficiente. A pergunta do artigo 32 (quem pode desligar) ganha a segunda metade: **quem lê o pedido**.
