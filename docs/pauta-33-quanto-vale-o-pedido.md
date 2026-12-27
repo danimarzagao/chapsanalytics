@@ -69,3 +69,26 @@ Lido: Autor et al., NBER 35720, versão de 7/10/2026 (texto e tabelas; sem mater
 **Conflito (regra 3.24):** a autora decidiu em 27/12 que não há conflito em escrever sobre a MetaReal e a Rozetta. O texto segue sem mencionar os clientes farmacêuticos, que não servem ao argumento.
 
 **Pendente:** estudo da OpenAI de 18/12, não lido e não usado.
+
+## Fontes adicionais para a v2 (busca de 27/12; NENHUMA lida na íntegra, só resultados de busca)
+
+**Prioridade 1, mudam o texto**
+1. MetaReal, página de resultados: diz publicar o resultado em inglês traduzido por IA sem correção humana. https://www.metareal.jp/ir/library/result.html
+2. Blog "人間の作業を禁止した会社" (tsuru1024): aplica "これでよいか" à tradução e aponta diferenças entre a versão japonesa e a inglesa do mesmo dia; ressalva que "sem correção" não prova "sem leitura". Creditar (regras 3.10 e 3.18). https://tsuru1024.exblog.jp/34067082
+3. Rozetta, levantamento sobre traduções de resultados de terceiros (11,3% de 1.545 empresas com erro claro, segundo a empresa, que vende a solução). https://www.rozetta.jp/news/2389/
+4. Bainbridge, "Ironies of Automation", *Automatica* 19(6):775–779, 1983: a hipótese do estoque já está lá, segundo a busca (operadores antigos "riding on their skills"). **A hipótese não pode sair como minha (regra 3.18).** Conferir a frase na p. 3 do PDF. https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf
+5. OpenAI, atualização sobre safety cases, 22/12: quem aprova e como. https://openai.com/index/openai-safety-cases-update/
+
+**Prioridade 2, sustentam ou contrariam**
+6. NIST SP 800-53 Rev. 5, AC-3(2), autorização dupla para comandos definidos. https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+7. OpenAI, "Staying in the loop", 18/12. https://openai.com/index/human-oversight-of-ai-research/
+8. FAA, SAFO 13002, 2013: incentivo ao voo manual. https://www.faa.gov/sites/faa.gov/files/other_visit/aviation_industry/airline_operators/airline_safety/SAFO13002.pdf
+9. Contraevidência: Pedersen et al., *Endoscopy* 2026;58(9):1003–1014, sem ganho nem perda significativos após a retirada da IA. https://codex.ucsf.edu/learning-and-deskilling-effects-artificial-intelligence-colonoscopy-among-endoscopists-different
+10. Par do anterior: Budzyń et al., *Lancet Gastroenterol Hepatol* 2025, 28,4% para 22,4%, observacional. https://www.sciencedirect.com/science/article/abs/pii/S2468125325001335
+
+**Prioridade 3, contexto**
+11. MetaReal, apresentação do 2º trimestre (15/10/2026): pessoal. https://www.metareal.jp/download/2026101502.pdf
+12. coki, coluna sobre a proibição. https://coki.jp/article/column/103964/
+13. Registro do experimento, AEARCTR-0015823. https://www.socialscienceregistry.org/trials/15823
+
+**Não achado:** entrevista de Goishi, quem recebe os pedidos, número de iniciantes na Rozetta, análise trabalhista japonesa. Idade média de 43 anos e 5,1 anos de casa valem só para a controladora, com 13 pessoas (fonte secundária): não usar como perfil do grupo.
