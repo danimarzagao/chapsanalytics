@@ -59,18 +59,25 @@ Vem da filosofia da linguagem. Em *How to Do Things with Words* (Lecture II, p. 
 
 O levantamento da Rozetta e os estudos médicos desceram para a nota.
 
-## 7. Antes de publicar
+## 7. Terceira rodada: a v5 da Dani
 
-- [ ] Abrir as duas fontes que não estão nos arquivos: a ordem de 2021 (Digital Shift Times) e Austin, p. 23. A nota diz, em seu nome, que você as leu.
-- [ ] Conferir no original japonês da coki e do BigGo as palavras 認められた e 承認された. O PDF da coki que você tem é tradução automática.
-- [x] Cena da autora: abre "O olho", em dois parágrafos. O trecho sobre alinhamento está no passado e vale para "qualquer organização", sem "hoje" nem "ainda vejo", para não apontar o empregador atual.
-- [ ] Aprovar a frase "Liam quem pedia e paravam ali", que é interpretação do relato da Dani.
+**Mudanças da autora, conferidas**
+
+- "O texto de 2021 falava em pedido, permissão e aprovação, e no de 2026 sobrou o pedido": os três termos (申請, 許可, 承認) estão no comunicado da PR Times de 1º de março de 2021.
+- "Um pedido que ninguém tem o encargo de recusar": mais exato do que "que ninguém pode recusar", porque o comunicado silencia, sem negar.
+- Austin fala em primeira pessoa e diz que todos podemos concordar: confere com o livro.
+- Faixas sem um escritório por vez (0,33 a 0,55 e 0,22 a 0,38) e o escritório de seis veteranos: conferem com a seção 4.3 do artigo.
+
+**Sugestão em aberto**
+
+- Fecho do lide: unir as duas frases curtas finais, que repetem "não chamou ninguém".
 
 ## Fontes
 
 - [Aviso da MetaReal à bolsa, 22 dez. 2026 (cópia BigGo)](https://finance.biggo.jp/news/jpx_tdnet_140120261222500636)
 - [BigGo Finance, reportagem](https://finance.biggo.jp/news/6df8266f-ed46-4342-859a-a2e4f127454d)
 - [coki](https://coki.jp/article/column/103964/)
+- [Ordem de 2021, PR Times](https://prtimes.com/main/html/rd/p/000000077.000006279.html)
 - [Ordem de 2021, Digital Shift Times](https://digital-shift.jp/flash_news/FN210307_2)
 - [Japan IR](https://japanir.jp/en/company/company-6182/ir/6182-20261222-01_wp_business_update/)
 - [Autor e colegas, versão de outubro](https://economics.mit.edu/sites/default/files/2026-10/Does%20AI%20Assistance%20Enhance%20or%20Erode%20Expertise%20Evidence%20from%20a%20Three-Month%20Field%20Experiment%20in%20Patent%20Drafting.pdf)
