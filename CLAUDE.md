@@ -372,6 +372,7 @@ afirme o que a fonte não contém quando você não conseguiu abri-la: foi assim
 **3.7 Norma, circular e regulamento têm revisão vigente.**
 Cheque a letra antes de citar. AC 00-46E contra 00-46F é a diferença entre parecer que
 você leu e ter lido.
+Segundo caso: o artigo 34 citava a NORMAM-511 de 2023, já substituída pela 1ª revisão, de maio de 2026.
 
 **3.8 Seu artigo anterior é fonte secundária sobre o mundo.**
 Reaproveitar número do próprio texto sem reverificar é a regra 3.5 com o agravante de ser
@@ -650,6 +651,10 @@ Nota escrita antes é projeto. Nota escrita depois é desculpa.
 texto muda entre rascunhos por causa de verificação, isso vai na nota, com o que estava
 escrito antes e o que a fonte diz. É a mesma prática que a série cobra das empresas sobre
 as quais escreve.
+
+**Correção de texto já publicado.** Compromisso público da autora no artigo 34: correção confirmada
+entra no alto do texto original, com data, e é mencionada no artigo seguinte; quem apontar um erro
+recebe resposta em até sete dias. Ao achar erro num artigo anterior, avisar a autora e redigir a nota.
 
 **A nota de verificação é texto publicado, na primeira pessoa da autora.**
 

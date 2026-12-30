@@ -558,3 +558,14 @@ As v1 a v3 são minhas; a v4 é da autora; a final é a v5 com novo fecho do lid
 - **O que a autora acrescentou:** a ordem de 2021 e o contraste com 2026 (1.36), o aprovador inventado por parte da imprensa, Austin e o navio, o "diagnose-without-execute" do VoxEU, a pesquisa da OpenAI de 18/12 e a cena pessoal que abre "O olho".
 - **Decisão da autora:** manter os recortes multidisciplinares, que eu propunha cortar.
 - **Forma:** corpo de cerca de 2.800 palavras, ritmo abaixo do alvo (desvio de 8,6), aceito pela autora.
+
+## Artigo 34, "O que venceu em 2026" (31/12/2026)
+
+As v1 a v3 são minhas; a v7 é da autora; a v8 aplicou a conferência; a v10, da autora, é a final. Viraram regra: 1.37, 1.38, 2.18, o segundo caso da 3.7 e a prática de correção da seção 5.
+
+- **Premissa vencida no texto sobre premissas vencidas (1.37):** a suspensão ligada ao processo da xAI. A autora corrigiu e contou o caso no corpo.
+- **Norma revista (3.7):** NORMAM-511.
+- **Pedido central omitido (1.38):** soberania. Quarto sinal da autora, conferido no parecer de 16/12.
+- **Uma ponta só da dependência (2.18).**
+- **Paráfrase que funde dois pares (3.11):** Meira escreve "trocando a previsão pela percepção e a otimização pela navegação"; o artigo diz "trocar a previsão pela navegação". Achei antes da v8, não corrigi nela e informei que as citações conferiam. As aspas conferiam, a paráfrase não. Conferir citação inclui a frase em volta das aspas.
+- **Ausência apoiada em trechos (2.9):** o texto diz que o parecer do PL 2338 não menciona capacidade de computação nem avaliação periódica da lei, e a nota declara que a busca foi em trechos. Não consegui abrir o parecer.
