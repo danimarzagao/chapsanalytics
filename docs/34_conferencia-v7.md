@@ -44,10 +44,15 @@ O seu registro diz isso: "A nota diz 'li', e quem leu foi o assistente". Vale pa
 
 ## Não consegui conferir
 
-- As quatro citações de Silvio Meira e o texto dele com Pierre Lucena. Não tenho os dois PDFs, e a busca não achou as frases.
-- A eleição da Mesa em 1º de fevereiro.
 - O movimento de 18 de dezembro no processo da xAI.
 
 ## Forma
 
 2.529 palavras pelo script, contra 1.737 da versão 3. Frases com até 8 palavras: 16%, contra alvo de 13%. Nenhum travessão e nenhuma referência sem citação. Se quiser cortar, o melhor candidato é a seção "Três incertezas", que traz quase todos os dados e poucas decisões.
+
+## Depois da conferência: os dois PDFs de Silvio Meira
+
+- As citações de "Cisnes Vermelhos" conferem com o texto: limiares, "promessas de calendário", "o ideal errado" e "conhecido ignorado". A crítica à independência está na 2.2; as cadências, na 9.3; as auditorias programadas, na 6.4, e não na 9.3.
+- No texto sobre o PL 2338, os três pedidos existem. O pedido central é outro: tratar a lei também como questão de poder, soberania e desenvolvimento, e ele não aparecia na versão 7. A versão 8 diz que ficou de fora. A lista de participantes da governança passou a incluir universidades e sociedade civil.
+- Não usado, e forte: na 6.4, Meira fala em "gatilhos de decisão explícitos" e em abandonar "quando as premissas falham". É a ligação mais direta com a tese do artigo.
+- A eleição da Mesa em 1º de fevereiro aparece na cobertura de dezembro.
