@@ -55,7 +55,7 @@ Não acho que 2027 comece mais incerto do que 2026 começou. Ele traz mais datas
 
 ## A data e o limiar
 
-Encontrei em Silvio Meira a peça que faltava à minha tabela, escrita um ano antes dela. Em "Cisnes Vermelhos e 26 tendências para 2026 e depois", o cientista-chefe da TDS.company propõe trocar a previsão pela navegação, com ações reversíveis, diversificadas e "acionadas por limiares observáveis, em vez de promessas de calendário". A minha tabela tem o calendário no cabeçalho.
+Encontrei em Silvio Meira a peça que faltava à minha tabela, escrita um ano antes dela. Em "Cisnes Vermelhos e 26 tendências para 2026 e depois", o cientista-chefe da TDS.company propõe trocar a previsão pela percepção e a otimização pela navegação, com ações reversíveis, diversificadas e "acionadas por limiares observáveis, em vez de promessas de calendário". A minha tabela tem o calendário no cabeçalho.
 
 Falamos de dimensões vizinhas. Eu trato da premissa que vence dentro de um modelo que continua servindo: a lei europeia mudou de data, e ainda sei o que é uma lei e onde lê-la. Meira trata do caso em que o modelo vence junto. O cisne negro de Nassim Taleb surpreende e depois se explica, enquanto o vermelho pode estar à vista de todos e mesmo assim passar, porque desmonta as categorias com que se tentaria entendê-lo.
 

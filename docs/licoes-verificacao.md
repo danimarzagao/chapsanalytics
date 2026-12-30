@@ -567,5 +567,5 @@ As v1 a v3 são minhas; a v7 é da autora; a v8 aplicou a conferência; a v10, d
 - **Norma revista (3.7):** NORMAM-511.
 - **Pedido central omitido (1.38):** soberania. Quarto sinal da autora, conferido no parecer de 16/12.
 - **Uma ponta só da dependência (2.18).**
-- **Paráfrase que funde dois pares (3.11):** Meira escreve "trocando a previsão pela percepção e a otimização pela navegação"; o artigo diz "trocar a previsão pela navegação". Achei antes da v8, não corrigi nela e informei que as citações conferiam. As aspas conferiam, a paráfrase não. Conferir citação inclui a frase em volta das aspas.
+- **Paráfrase que funde dois pares (3.11):** Meira escreve "trocando a previsão pela percepção e a otimização pela navegação"; as versões 7 a 10 diziam "trocar a previsão pela navegação". Corrigido na final, com autorização da autora. Achei antes da v8, não corrigi nela e informei que as citações conferiam. As aspas conferiam, a paráfrase não. Conferir citação inclui a frase em volta das aspas.
 - **Ausência apoiada em trechos (2.9):** o texto diz que o parecer do PL 2338 não menciona capacidade de computação nem avaliação periódica da lei, e a nota declara que a busca foi em trechos. Não consegui abrir o parecer.
