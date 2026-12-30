@@ -225,6 +225,17 @@ Caso de origem: a autora achou a ordem de 2021 da mesma empresa, que exigia apro
 representante. O contraste com 2026 pesa mais do que o silêncio sozinho, e o comunicado já citava a
 ordem antiga.
 
+**1.37 Premissa sobre fato em andamento se reconfere no dia da entrega.**
+Caso de origem: a v8 do artigo 34 dizia que o processo da xAI suspendia a fiscalização da lei do
+Colorado. A empresa tinha desistido da ação em 18 de dezembro, e o Departamento de Justiça, no dia
+23. Um movimento do dia 18 já estava anotado como não verificado, e a entrega saiu sem avisar.
+Processo, votação, prazo e cargo se buscam de novo no dia. Pendência conhecida é dita à autora.
+
+**1.38 Ao tirar uma lista das demandas de alguém, diga se o pedido central ficou fora.**
+Caso de origem: os três sinais para o PL 2338, tirados do texto de Meira e Lucena, deixavam fora a
+soberania, que é o centro dele. A autora resolveu com um quarto sinal, traduzido em algo que se
+confere: dinheiro, prazo e responsável.
+
 ---
 
 ## 2. Regras de números
@@ -316,6 +327,11 @@ Caso de origem: o corpo da v3 do artigo 33 dizia que o quinto mais baixo dos nov
 e deixava na nota que o seguinte caiu 42 e que as notas boas subiram 19 (p = 0,20). O recorte
 sugeria piora; o conjunto mostra separação. Ou entram todas as faixas, ou nenhuma. Em teste de
 robustez, citar a faixa inteira dos resultados, e não um só caso.
+
+**2.18 Conta de dependência mostra as duas pontas.**
+Caso de origem: o artigo 34 dizia que três premissas ligadas à mesma causa caem juntas em até 30% dos
+casos, contra 3% se independentes, e calava que a chance de ficarem todas de pé também sobe, de um
+terço para até 70%. Dependência aumenta os dois extremos.
 
 ---
 
