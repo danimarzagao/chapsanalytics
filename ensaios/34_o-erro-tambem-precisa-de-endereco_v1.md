@@ -88,7 +88,7 @@ Se a decisão mais elogiada do ano estivesse errada, quem na sua empresa saberia
 
 ## Nota de verificação
 
-**O que reli.** Inteiros: os artigos de abril a julho, "Dezenove por cento", "Seis dias úteis", "Mesmo prompt, quatro comportamentos", "Dois dias", "O ouvido de fora", "Quem pode desligar" e "Quem lê o pedido". Dos demais, a abertura, o fecho e trechos. A lista de erros vale para o que reli.
+**O que reli.** Inteiros: os artigos de abril a julho, "Dezenove por cento", "Seis dias úteis", "Mesmo prompt, quatro comportamentos", "Dois dias", "O ouvido de fora", "Quem pode desligar" e "Quem lê o pedido". De outros, só a abertura, o fecho ou trechos. Não reabri quatro textos, três deles de agosto. A lista de erros vale para o que reli.
 
 **Os erros.** As frases entre aspas são dos textos originais. De 20 de abril a 11 de outubro são 174 dias; de 20 de abril a 30 de agosto, 132. As datas dos artigos são as dos meus arquivos e podem diferir em algum dia da publicação. Os números de Cruces e colegas são os da versão que li para a segunda edição do livro; a diferença entre 0,300 e 0,200 tem p = 0,398, e o ganho retido pelos menos escolarizados é de 0,171 desvio-padrão.
 
