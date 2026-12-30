@@ -29,3 +29,10 @@ Tese: a regra foi adiada e o trabalho não esperou.
 - AI Act: alto risco autônomo para 2/12/2027 (várias fontes; conferir no Jornal Oficial).
 - Contraponto: CFM 2.454 em vigor desde agosto; Resolução CNE/CP 1/2026. Nem tudo foi adiado.
 Risco: envelhece rápido e depende de datas.
+
+## Decisão da autora e achados da releitura
+Escolhida: A com B. Erros sem correção achados nos textos do Drive (conferir na versão publicada):
+- "Dezenove por cento" (30/8): "dezesseis meses" desde abril; foram 132 dias. Subtítulo e fecho.
+- "Pare de contratar humanos" (24/5): AI Act "em vigor pleno em agosto"; acordo de adiamento em 7/5.
+- Mesmo texto: Perrow (1984) "depois de estudar Three Mile Island e Chernobyl" (1986).
+- "Dezenove por cento" diz que abril citava Silvio Meira; as duas versões de abril no Drive não citam.
