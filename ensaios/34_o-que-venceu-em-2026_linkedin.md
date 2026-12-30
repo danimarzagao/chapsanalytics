@@ -1,4 +1,4 @@
-Em maio, escrevi que a lei europeia de IA entraria "em vigor pleno em agosto". Seis dias antes do prazo, as regras de alto risco foram adiadas para dezembro de 2027.
+Em maio, escrevi que a lei europeia de IA entraria "em vigor pleno em agosto". Seis dias antes do prazo, as regras de alto risco previstas para aquele mês passaram para dezembro de 2027.
 
 No mesmo artigo, disse que o Colorado exigiria avaliações anuais de impacto a partir de junho. Essa exigência já tinha caído dez dias antes de eu publicar.
 
